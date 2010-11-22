@@ -1,1 +1,1 @@
-Details to be released after our first planning meeting!
+Details to be released after our first [[planning meeting|Planning Meetings]]!
