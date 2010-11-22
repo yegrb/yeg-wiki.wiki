@@ -1,1 +1,5 @@
-Welcome to the yeg-wiki wiki!
+This wiki is a place YEGRB members to post all the information that doesn't go onto our blog.  If you want to contribute sign up for GitHub and change away!
+
+ * __Learn__ - from our list of [[Ruby Books]] 
+ * __Connect__ - with out [[Speakers]] and with other [[Members]]
+* __Work__ - find [[Ruby Jobs In Edmonton]]
