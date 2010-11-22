@@ -4,3 +4,8 @@ This wiki is a place YEGRB members to post all the information that doesn't go o
  * __Connect__ - with our [[Speakers]], do a talk from our [[Hitlist]] or participate in a [[Hackup]] with the other [[Members]]
 * __Work__ - find [[Ruby Jobs In Edmonton]]
 * __Help Out__ - by [[Volunteering]] or attending one of our [[Planning Meetings]]
+
+About Us
+---------------
+
+YEGRB is a meetup for rubyist living in and around Edmonton.  Like the cyclons [[we've got a plan|Mission Statement]].
