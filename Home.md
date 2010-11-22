@@ -1,4 +1,4 @@
-This wiki is a place YEGRB members to post all the information that doesn't go onto our website.  If you want to contribute sign up for GitHub and change away!
+This wiki is a place for YEGRB members to post all the information that doesn't go onto our website.  If you want to contribute sign up for GitHub and change away!
 
  * __Learn__ - from our list of [[ruby resources]]
  * __Connect__ - with our [[speakers]], do a talk from our [[hitlist]] or participate in a [[hackup|Hackups]]
