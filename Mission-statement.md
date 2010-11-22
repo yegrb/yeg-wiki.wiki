@@ -1,1 +1,1 @@
-Details to be released after our first [[planning meeting|Planning Meetings]]!
+Ok, you caught us.  We don't have a plan yet but we will after our first [[planning meeting|Planning Meetings]]!
