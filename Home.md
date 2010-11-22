@@ -8,4 +8,4 @@ This wiki is a place YEGRB members to post all the information that doesn't go o
 About Us
 ---------------
 
-YEGRB is a meetup for rubyist living in and around Edmonton.  Like the cyclons [[we've got a plan|Mission Statement]].
+YEGRB is a meetup for rubyist living in and around Edmonton.  Like the cyclons [[we've got a plan|Mission]].
