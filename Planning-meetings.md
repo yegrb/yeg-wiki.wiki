@@ -1,4 +1,4 @@
-Planning meetings are where YEGRB gets together and makes the big decisions.\
+Planning meetings are where YEGRB gets together and makes the big decisions.
 
 Upcoming Meetings
 ------------------------------
