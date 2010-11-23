@@ -1,5 +1,7 @@
-Planning meetings are where YEGRB gets together and makes the big decisions.
+Planning meetings are where YEGRB gets together and makes the big decisions.  Meetings happen virtually in the #yegrb irc channel on freenode.
+
+Prior to each meeting an agenda is posted which we'll go through at the meeting.  Afterwards meeting minutes are made available.
 
 Upcoming Meetings
 ------------------------------
-TBA (Dec 2010?)
+* [[Planning Meeting 1]] - TBA (Dec 2010?)
