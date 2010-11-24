@@ -1,29 +1,48 @@
-WHEN: TBD (Dec 2010) 
+WHEN: TBD (Dec 2010)  
 WHERE: Online in the #yegrb channel on irc.freenode.net and in person at Original Joe's varsity 
 
 Agenda
 =======
 
 1. What is our mission?
-  1. What is a mission?
-  2. Review feedback
-  3. Draft a mission
-  4. Approve a mission
+    1. What is a mission?
+    2. Review feedback
+    3. Draft a mission
+    4. Approve a mission
 2. What are our objectives for the next year?
-3. What goals must we complete to achieve these objectives?
-4. Who's doing what?
+3. Who's doing what?
 
 What Is Our Mission?
 ----------------------------------
-A mission is a single statement of our aspirations and dreams.  It should inspire us, direct us, and challenge us.
+A mission is a single statement of our aspirations and dreams.  It's meant to direct us when we're not sure what we're doing and inspire us when we're lagging!
 
 Over the past month I've reached out to the YEGRB community to find out there dreams and aspirations.  Some of the comments included:
 
-  "YEGRB's mission is to make Edmonton a world-class destination for Ruby software development by inspiring, empowering, and connecting the Edmonton Ruby community."
-  "To promote and encourage the use of ruby as a viable platform for developing applications of all types an complexity."
-  "Raise awareness of the ruby community and make people better at what they do."
-  "Bringing people together to share the wondrous side of Ruby while building a community of enthusiastic software developers/designers."
+*  "YEGRB's mission is to make Edmonton a world-class destination for Ruby software development by **inspiring**, **empowering**, and **connecting** the Edmonton Ruby community."  
+*  "To **promote** and **encourage** the use of ruby as a viable platform for developing applications of all types an complexity."  
+*  "**Raise awareness** of the ruby community and **make people better** at what they do."  
+*  "**Bringing people together** to **share the wondrous side of Ruby** while **building a community** of enthusiastic software developers/designers."  
+*  "To offer the Edmonton community **an alternative** to .net and Java as the de facto platforms."  
+*  "A chance to **shake up** conventional, 'enterprise' thinking for software development."  
+*  "A **vibrant**/**welcoming** ruby group with around 20-30 people who are **excited** about ruby/web/technology and are doing something interesting with it."  
+*  "People will be **brought together** on the commonality of web development. Membership will increase, which will potentially get some sponsors and an increase in talks/stand ups."
 
 Trying to bring these together into one ambitious statement I propose we start with:
 
-  "YEGRB is a community of like-minded ruby enthusiasts in Edmonton, Canada.  Our mission is to transform Edmonton into a world-class ruby destination by inspiring and promoting success, empowering community members, and connect local rubyists."
+ **"YEGRB is a community of like-minded ruby enthusiasts in Edmonton, Canada.  Our mission is to transform Edmonton into a world-class ruby destination by inspiring and raising awareness of ruby and local successes, empowering community members to shake things up, and bringing together a vibrant community of local developers, designers and organisations."**
+
+Thoughts?
+
+What Are Our Objectives For The Next Year?
+---------------------------------------------
+A mission is great and all, but what do we actually want to do over the next year?  Some ideas to get us started:
+
+*  "**Talks** and **hackups** are always good stuff. Inviting people from other communities to **compare and contrast the programming world** (how would you do this in C#?, for example)."
+*  "A '**cottage industry**' of economically viable developers that can tackle ruby development for clients around the world."
+*  "YEGRB could become a **foundation** for launching new businesses and projects using Ruby in Edmonton, a **social network** for local creators, a **resource** for new rubyists, an **outreach** to other local organisations, a **host** to Rubyists from outside Edmonton"
+
+**TODO**: Make a list of possible objectives
+
+Who's doing what?
+------------------------------------------------
+There's a lot of work we want to do over the next year.  It's time to decide who's doing what!
