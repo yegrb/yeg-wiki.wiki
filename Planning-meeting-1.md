@@ -9,8 +9,9 @@ Agenda
     2. Review feedback
     3. Draft a mission
     4. Approve a mission
-2. What are our objectives for the next year?
-3. Who's doing what?
+2. What opportunities are out there?
+3. What are our objectives for the next year?
+4. Who's doing what?
 
 What Is Our Mission?
 ----------------------------------
@@ -33,15 +34,42 @@ Trying to bring these together into one ambitious statement I propose we start w
 
 Thoughts?
 
+What Opportunities Are Out There?
+-----------------------------------------------------
+YEGRB has lots of opportunity to make a difference.  Some examples I've heard include:
+
+* meetups
+* hackups
+* a YEGRB wiki
+* shared resources
+* tutoring
+* mentoring
+* code camps
+* volunteer work
+* outreach to schools, universities, and colleges
+* cross pollination events
+* invite a speaker from other groups
+* provide speaker to other groups
+* sitting down and talking about ideas, or how to do thing
+* create a git repo to show Edmonton skills (DONE! https://github.com/yegrb)
+
 What Are Our Objectives For The Next Year?
 ---------------------------------------------
-A mission is great and all, but what do we actually want to do over the next year?  Some ideas to get us started:
+A mission is great and all, but what do we actually want to do over the next year?  Here are some of the ideas I've heard already:
 
 *  "**Talks** and **hackups** are always good stuff. Inviting people from other communities to **compare and contrast the programming world** (how would you do this in C#?, for example)."
 *  "A '**cottage industry**' of economically viable developers that can tackle ruby development for clients around the world."
 *  "YEGRB could become a **foundation** for launching new businesses and projects using Ruby in Edmonton, a **social network** for local creators, a **resource** for new rubyists, an **outreach** to other local organisations, a **host** to Rubyists from outside Edmonton"
 
-**TODO**: Make a list of possible objectives
+So what are our objectives for the next year? I've got some examples to get us started.
+
+* Regular hackups
+* Regular meetups
+* Collaborate on an official YEGRB projects
+* Create a directory of local rubyists and organisations to help connect them together
+* Run a ruby event in conjenction with one of the local schools or universities
+* Create a showcase of local ruby success stories
+* Build a great website
 
 Who's doing what?
 ------------------------------------------------
