@@ -63,6 +63,7 @@ A mission is great and all, but what do we actually want to do over the next yea
 
 So what are our objectives for the next year? I've got some examples to get us started.
 
+* Get a kickass logo!
 * Regular hackups
 * Regular meetups
 * Collaborate on an official YEGRB projects
