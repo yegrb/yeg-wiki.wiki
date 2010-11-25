@@ -67,7 +67,7 @@ So what are our objectives for the next year? I've got some examples to get us s
 * Regular meetups
 * Collaborate on an official YEGRB projects
 * Create a directory of local rubyists and organisations to help connect them together
-* Run a ruby event in conjenction with one of the local schools or universities
+* Run a ruby event in conjunction with one of the local schools or universities
 * Create a showcase of local ruby success stories
 * Build a great website
 
