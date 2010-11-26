@@ -1,5 +1,5 @@
-WHEN: TBD (Dec 2010)  
-WHERE: Online in the #yegrb channel on irc.freenode.net and in person at TBD
+**WHEN**: Tuesday Dec 6th at 20:00  
+**WHERE**: Online in the #yegrb channel on irc.freenode.net and in person at TBD
 
 Agenda
 =======
