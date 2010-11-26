@@ -1,5 +1,5 @@
 **WHEN**: Tuesday Dec 6th at 20:00  
-**WHERE**: Online in the #yegrb channel on irc.freenode.net and in person at TBD
+**WHERE**: Online in the #yegrb channel on irc.freenode.net ([[web-based irc client|http://webchat.freenode.net/?channels=yegrb&uio=MTE9MzY5cf]])
 
 Agenda
 =======
