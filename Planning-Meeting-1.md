@@ -1,5 +1,5 @@
 **WHEN**: Tuesday Dec 6th at 19:00  
-**WHERE**: Online in the #yegrb channel on irc.freenode.net ([[web-based irc client|http://webchat.freenode.net/?channels=yegrb&uio=MTE9MzY5cf]])  
+**WHERE**: Online in the #yegrb channel on irc.freenode.net ([[web-based irc client|http://webchat.freenode.net/?channels=yegrb&uio=MTE9MzY5cf]]) or in person at Pub 1905 on Jasper Ave  
 ([[add it to Google Calendar|https://www.google.com/calendar/hosted/yegrb.com/event?action=TEMPLATE&tmeid=MjdtaGtrcWMzdm1zYnMyZzBqNGdnbjlodGMgeWVncmIuY29tXzRwbWIzaGMzanY0amM3NWpob2R2Nm0ycmtjQGc&tmsrc=yegrb.com_4pmb3hc3jv4jc75jhodv6m2rkc%40group.calendar.google.com]])
 
 Agenda
