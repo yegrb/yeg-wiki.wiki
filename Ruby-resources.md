@@ -8,3 +8,4 @@ Ruby Websites
 * [[railsapi.com|http://railsapi.com]] - Provides an instant search to the rdoc for ruby (1.8 and 1.9), rails (2.3.7 and 3) as well many other popular gems.
 * [[railscasts.com|http://railscasts.com]] - learn rails the easy way, by watching an expert in these handy screencasts
 * [[rubydoc.info|http://rubydoc.info]] - handy doc on lots of third-party ruby gems
+* [[railswizard.org|http://railswizard.org/]] - a quickstart wizard for your Rails apps
