@@ -50,6 +50,7 @@ what don't we want  YEGRB to be
  * Keeping going
  * Don't want to turn people away
  * Don't want it to become intimidating or scary.  It should welcome all.
+ * Shouldn't try to do everything and fail.  Do a few things well.
 
 What Opportunities Are Out There?
 -----------------------------------------------------
