@@ -114,4 +114,4 @@ There's a lot of work we want to do over the next year.  It's time to decide who
  * ruby primer kit (daniel, ryan)
  * training, a weekend training course (mike)
  * website (mark)
- * public people (???)
+ * public people (fletcher, daniel, mark)
