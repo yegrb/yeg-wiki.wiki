@@ -107,3 +107,11 @@ What are we doing?
 Who's doing what?
 ------------------------------------------------
 There's a lot of work we want to do over the next year.  It's time to decide who's doing what!
+
+ * Meetups (mark)
+ * Hackups (scott, fletcher, guitarkat)
+ * github projects --> manage the set of projects (nathan, chris)
+ * ruby primer kit (daniel, ryan)
+ * training, a weekend training course (mike)
+ * website (mark)
+ * public people (???)
