@@ -48,9 +48,9 @@ Kat - more mentoring and practice
 what don't we want  YEGRB to be
 ===============================
 
- * YEGpy
- * Keeping focus on Ruby
- * Keeping going
+ * Don't want to be YEGpy
+ * Don't want to lose focus on Ruby
+ * Don't want to stop
  * Don't want to turn people away
  * Don't want it to become intimidating or scary.  It should welcome all.
  * Shouldn't try to do everything and fail.  Do a few things well.
@@ -115,3 +115,7 @@ There's a lot of work we want to do over the next year.  It's time to decide who
  * training, a weekend training course (mike)
  * website (mark)
  * public people (fletcher, daniel, mark)
+
+Next Meeting
+---------------------
+Our next planning meeting is going to be in three months in Feb-March
