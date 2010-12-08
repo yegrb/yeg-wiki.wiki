@@ -35,6 +35,12 @@ Trying to bring these together into one ambitious statement I propose we start w
 
 Thoughts?
 
+Scott - In two years I want to see us doing big things.  Doesn't have to be Ruby.  More hackups.
+Nathan - Draw inspiration from seattle.rb  Open-source projects that we hack on.
+  Mark: Send out an email linking to yegrb account
+Fletcher - raise profile profile yegrb.  Reach out to other ruby groups.  A lot more talent in YEG than people realise.  Bring in more people from outside the ruby community.  (especially design)  Vote to work on a gem at a hackup.  Grow the ruby community with events like an installfest
+Daniel - Meetup with other groups (road trip or railscamp), have a day long conference, go talk to university (UACS, comp eng, business), day long local conference, corporate lunch and learns, do more non-ruby things, full day hackups
+
 What Opportunities Are Out There?
 -----------------------------------------------------
 YEGRB has lots of opportunity to make a difference.  Some examples I've heard include:
