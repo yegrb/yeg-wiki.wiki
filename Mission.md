@@ -9,3 +9,7 @@ We'll achieve this growth by:
  * **connecting**, the ruby community with each other and the community at large
 
 This mission was developed with input from our [[first planning meeting| Planning Meeting 1]] as well as from surveys and discussions with YEGRB members.
+
+The following members have reviewed and support this mission:
+
+ * [[Mark Bennett|https://github.com/MarkBennett]]
