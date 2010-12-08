@@ -93,6 +93,15 @@ So what are our objectives for the next year? I've got some examples to get us s
 * Create a showcase of local ruby success stories
 * Build a great website
 
+What are we doing?
+
+ * During the talk have someone guiding questions ("the plants") (Scott)
+ * Hackups (scott, fletcher)
+ * github projects --> manage the set of projects (nathan, chris)
+ * ruby primer kit (daniel, ryan)
+ * training, a weekend training course (mike)
+* 
+
 Who's doing what?
 ------------------------------------------------
 There's a lot of work we want to do over the next year.  It's time to decide who's doing what!
