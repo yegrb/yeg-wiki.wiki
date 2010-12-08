@@ -14,3 +14,4 @@ The following members have reviewed and support this mission:
 
  * [[Mark Bennett|https://github.com/MarkBennett]]
  * [[Chris Brulak|https://github.com/cbrulak]]
+ * [[Daniel Huckstep|https://github.com/darkhelmet]]
