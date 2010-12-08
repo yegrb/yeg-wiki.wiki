@@ -41,6 +41,15 @@ Nathan - Draw inspiration from seattle.rb  Open-source projects that we hack on.
 Fletcher - raise profile profile yegrb.  Reach out to other ruby groups.  A lot more talent in YEG than people realise.  Bring in more people from outside the ruby community.  (especially design)  Vote to work on a gem at a hackup.  Grow the ruby community with events like an installfest
 Daniel - Meetup with other groups (road trip or railscamp), have a day long conference, go talk to university (UACS, comp eng, business), day long local conference, corporate lunch and learns, do more non-ruby things, full day hackups
 
+what don't we want  YEGRB to be
+===============================
+
+ * YEGpy
+ * Keeping focus on Ruby
+ * Keeping going
+ * Don't want to turn people away
+ * Don't want it to become intimidating or scary.  It should welcome all.
+
 What Opportunities Are Out There?
 -----------------------------------------------------
 YEGRB has lots of opportunity to make a difference.  Some examples I've heard include:
