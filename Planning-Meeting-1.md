@@ -52,6 +52,8 @@ what don't we want  YEGRB to be
  * Don't want to turn people away
  * Don't want it to become intimidating or scary.  It should welcome all.
  * Shouldn't try to do everything and fail.  Do a few things well.
+ * Don't want it to be the same people talking all the time.  More open conversations, less of the same people.
+ * Don't skip meetups.  Fill time without something else (reverse talk)
 
 What Opportunities Are Out There?
 -----------------------------------------------------
