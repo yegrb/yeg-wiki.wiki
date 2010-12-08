@@ -96,11 +96,11 @@ So what are our objectives for the next year? I've got some examples to get us s
 What are we doing?
 
  * During the talk have someone guiding questions ("the plants") (Scott)
- * Hackups (scott, fletcher)
+ * Hackups (scott, fletcher, guitarkat)
  * github projects --> manage the set of projects (nathan, chris)
  * ruby primer kit (daniel, ryan)
  * training, a weekend training course (mike)
-* 
+ * website (mark)
 
 Who's doing what?
 ------------------------------------------------
