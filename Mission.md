@@ -8,4 +8,4 @@ We'll achieve this growth by:
  * **sharing**, the ruby community's stories and success
  * **connecting**, the ruby community with each other and the community at large
 
-This mission was developed with input from our [[first planning meeting| Planning Meeting 1]].
+This mission was developed with input from our [[first planning meeting| Planning Meeting 1]] as well as from surveys and discussions with YEGRB members.
