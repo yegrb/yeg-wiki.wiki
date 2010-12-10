@@ -9,3 +9,4 @@ Ruby Websites
 * [[railscasts.com|http://railscasts.com]] - learn rails the easy way, by watching an expert in these handy screencasts
 * [[rubydoc.info|http://rubydoc.info]] - handy doc on lots of third-party ruby gems
 * [[railswizard.org|http://railswizard.org/]] - a quickstart wizard for your Rails apps
+* [[ruby-toolbox.com|http://ruby-toolbox.com/]] - know your options
