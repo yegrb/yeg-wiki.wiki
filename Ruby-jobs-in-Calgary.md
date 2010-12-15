@@ -1,1 +1,1 @@
-I don't know many details, but a couple Calgary based recruiters are looking for Rails contractors. [[Contact me]http://github.com/AdamDotCom] for more info.
+I don't know many details, but a couple Calgary based recruiters are looking for Rails contractors. [[Contact me|http://github.com/AdamDotCom]] for more info.
