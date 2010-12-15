@@ -2,7 +2,7 @@ This wiki is a place for YEGRB members to post all the information that doesn't 
 
  * __Learn__ - from our list of [[ruby resources]]
  * __Connect__ - with our [[speakers]], do a talk from our [[hitlist]] or participate in a [[hackup|Hackups]]
-* __Work__ - find [[Ruby Jobs In Edmonton]]
+* __Work__ - find [[Ruby Jobs In Edmonton]] [[Ruby Jobs in Calgary]]
 * __Help Out__ - by [[volunteering]] or attending one of our [[planning meetings]]
 
 About Us
