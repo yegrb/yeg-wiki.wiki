@@ -10,3 +10,6 @@ Ruby Websites
 * [[rubydoc.info|http://rubydoc.info]] - handy doc on lots of third-party ruby gems
 * [[railswizard.org|http://railswizard.org/]] - a quickstart wizard for your Rails apps
 * [[ruby-toolbox.com|http://ruby-toolbox.com/]] - know your options
+* [[rails-bestpractices.com/|http://rails-bestpractices.com]] - discuss patterns to improve your Rails apps
+* [[rubyflow.com|http://www.rubyflow.com/]] - aggregating the latest ruby content and blogs
+* [[railsbridge.org|http://railsbridge.org/]] - an inclusive and friendly ruby-on-rails community
