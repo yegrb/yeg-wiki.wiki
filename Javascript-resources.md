@@ -1,5 +1,14 @@
 This list is mirrored from a [[blog post|http://blog.reybango.com/2010/12/15/what-to-read-to-get-up-to-speed-in-javascript/?utm_source=javascriptweekly&utm_medium=email]] by [[Rey Bango|http://blog.reybango.com/]].  It was so good that I copied it to make sure it's never lost!
 
+What if *I* had to Choose Just 3 Books
+===============================
+
+If I had to choose just three books to have in my stash, I’d go with the following:
+
+* [[Professional JavaScript for Web Developers (Wrox Programmer to Programmer)|http://www.amazon.com/gp/product/047022780X?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=047022780X]]
+* [[Object-Oriented JavaScript: Create scalable, reusable high-quality JavaScript applications and libraries|http://www.amazon.com/gp/product/1847194141?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=1847194141]]
+* [[JavaScript Patterns|http://www.amazon.com/gp/product/0596806752?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=0596806752]]
+
 Introductory
 =========
 
@@ -68,12 +77,3 @@ Blogs
 * Nicholas C. Zakas
 * David Flanagan
 * Rey Bango – That’s me! Here’s my feed URL. Subscribe!
-
-What if *I* had to Choose Just 3 Books
-===============================
-
-If I had to choose just three books to have in my stash, I’d go with the following:
-
-Professional JavaScript for Web Developers (Wrox Programmer to Programmer)
-Object-Oriented JavaScript: Create scalable, reusable high-quality JavaScript applications and libraries
-JavaScript Patterns
