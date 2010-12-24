@@ -76,4 +76,4 @@ Blogs
 * Christophe Porteneuve
 * Nicholas C. Zakas
 * David Flanagan
-* Rey Bango – That’s me! Here’s my feed URL. Subscribe!
+* Rey Bango
