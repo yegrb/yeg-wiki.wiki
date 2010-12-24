@@ -5,11 +5,11 @@ Introductory
 
 These are books that will give you the fundamentals of the JavaScript language and get you started:
 
-* JavaScript: The Good Parts
-* Professional JavaScript for Web Developers (Wrox Programmer to Programmer)
-* ppk on JavaScript, 1/e
-* Beginning JavaScript with DOM Scripting and Ajax: From Novice to Professional (Beginning: from Novice to Professional)
-* Eloquent JavaScript (Online Resource)
+* [[JavaScript: The Good Parts|http://www.amazon.com/gp/product/0596517742?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=0596517742]]
+* [[Professional JavaScript for Web Developers (Wrox Programmer to Programmer)|http://www.amazon.com/gp/product/047022780X?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=047022780X]]
+* [[ppk on JavaScript, 1/e|http://www.amazon.com/gp/product/0321423305?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=0321423305]]
+* [[Beginning JavaScript with DOM Scripting and Ajax: From Novice to Professional (Beginning: from Novice to Professional)|http://www.amazon.com/gp/product/1590596803?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=1590596803]]
+* [[Eloquent JavaScript (Online Resource)|http://eloquentjavascript.net/]]
 
 Intermediate
 ==========
