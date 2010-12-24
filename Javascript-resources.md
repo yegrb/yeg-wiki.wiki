@@ -53,27 +53,27 @@ As Peter van der Zee likes to call it “godmode; the actual specification”. W
 Blogs
 ======
 
-* ScriptJunkie.com – I’m a little biased on this one because I manage this site but I work hard to get really good content about JavaScript as well as HTML & CSS
-* JSmentors.com – the JavaScript mailing list I started with Asen Bozhilov which provides a safe, professional place to discuss JavaScript and learn from the best
-* DailyJS
-* BadassJS
-* JavaScript Weekly Newsletter
-* JSMag – Monthly Magazine
-* YUI Theatre – Tons of videos on JavaScript-related topics
-* John Resig
-* Peter van der Zee
-* Peter Michaux
-* Garrett Smith
-* Juriy Zaytsev a.k.a. kangax
-* Dmitry A. Soshnikov
-* Steven Levithan
-* John-David Dalton
-* Stoyan Stefanov
-* Benjamin Rosseaux a.k.a. BeRo
-* Diego Perini
-* Angus Croll
-* Christian C. Salvadó
-* Christophe Porteneuve
-* Nicholas C. Zakas
-* David Flanagan
-* Rey Bango
+* [[ScriptJunkie.com|http://scriptjunkie.com/]] – I’m a little biased on this one because I manage this site but I work hard to get really good content about JavaScript as well as HTML & CSS
+* [[JSmentors.com|http://jsmentors.com/]] – the JavaScript mailing list I started with Asen Bozhilov which provides a safe, professional place to discuss JavaScript and learn from the best
+* [[DailyJS|http://dailyjs.com/]]
+* [[BadassJS|http://badassjs.com/]]
+* [[JavaScript Weekly Newsletter|http://javascriptweekly.com/]]
+* [[JSMag|http://www.jsmag.com/]] – Monthly Magazine
+* [[YUI Theatre|http://developer.yahoo.com/yui/theater/]] – Tons of videos on JavaScript-related topics
+* [[John Resig|http://ejohn.org/category/blog/]]
+* [[Peter van der Zee|http://qfox.nl/weblog]]
+* [[Peter Michaux|http://michaux.ca/]]
+* [[Garrett Smith|http://jsmentors.com/Garrett-Smith.html]]
+* [[Juriy Zaytsev|http://jsmentors.com/Juriy-Zaytsev.html]] a.k.a. kangax
+* [[Dmitry A. Soshnikov|http://jsmentors.com/Dmitry-A-Soshnikov.html]]
+* [[Steven Levithan|http://jsmentors.com/Steven-Levithan.html]]
+* [[John-David Dalton|http://jsmentors.com/John-David-Dalton.html]]
+* [[Stoyan Stefanov|http://jsmentors.com/Stoyan-Stefanov.html]]
+* [[Benjamin Rosseaux|http://jsmentors.com/Benjamin-Rosseaux.html]] a.k.a. BeRo
+* [[Diego Perini|http://jsmentors.com/Diego-Perini.html]]
+* [[Angus Croll|http://jsmentors.com/Angus-Croll.html]]
+* [[Christian C. Salvadó|http://jsmentors.com/Christian-C-Salvado.html]]
+* [[Christophe Porteneuve|http://jsmentors.com/%22Christophe-Porteneuve.html%22]]
+* [[Nicholas C. Zakas|http://jsmentors.com/Nicholas-C-Zakas.html]]
+* [[David Flanagan|http://jsmentors.com/David-Flanagan.html]]
+* [[Rey Bango|http://feeds.feedburner.com/reybango/zSyW]]
