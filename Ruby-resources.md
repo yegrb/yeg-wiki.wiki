@@ -6,10 +6,16 @@ Ruby Books
 Ruby Websites
 --------------------------
 * [[railsapi.com|http://railsapi.com]] - Provides an instant search to the rdoc for ruby (1.8 and 1.9), rails (2.3.7 and 3) as well many other popular gems.
-* [[railscasts.com|http://railscasts.com]] - learn rails the easy way, by watching an expert in these handy screencasts
 * [[rubydoc.info|http://rubydoc.info]] - handy doc on lots of third-party ruby gems
 * [[railswizard.org|http://railswizard.org/]] - a quickstart wizard for your Rails apps
 * [[ruby-toolbox.com|http://ruby-toolbox.com/]] - know your options
 * [[rails-bestpractices.com/|http://rails-bestpractices.com]] - discuss patterns to improve your Rails apps
 * [[rubyflow.com|http://www.rubyflow.com/]] - aggregating the latest ruby content and blogs
 * [[railsbridge.org|http://railsbridge.org/]] - an inclusive and friendly ruby-on-rails community
+
+Screencasts
+--------------------
+* [[Offical Rails 3 screencasts|http://rubyonrails.org/screencasts/rails3/]] - Released in tandem with Rails 3, these screencasts cover the basics
+* [[railscasts.com|http://railscasts.com]] - learn rails the easy way, by watching an expert in these handy (and *free*) screencasts
+* [[railstutorial.org|http://railstutorial.org/]] - these screencasts are 15 hours peering over the shoulder of a professional Ruby developer
+* [[Ruby on Rails screencast gallery|http://rubyonrails.org/screencasts]] - a gallery of Ruby and Rails screencasts maintained by the Rails project
