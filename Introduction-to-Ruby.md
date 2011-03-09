@@ -16,4 +16,4 @@ Once you've got the basics covered I suggest heading to our [[Ruby resources]] p
 Learning Ruby on Rails
 -----------------------
 
-Coming soon.
+Coming soon. For now read up on Rails in our [[Ruby resources]] page.
