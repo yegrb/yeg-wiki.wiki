@@ -2,6 +2,10 @@
 
   * [Ruby Gems](http://rubygems.org)
 
+### Bundler
+
+  * [Bundler](http://gembundler.com)
+
 ### RailsCasts List of Favourite Gems
 
   * JavaScript: [jQuery](http://jquery.com/) with [jquery-rails](https://github.com/indirect/jquery-rails)
