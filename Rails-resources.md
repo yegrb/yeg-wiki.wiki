@@ -2,7 +2,7 @@
 
   * [Ruby Gems](http://rubygems.org)
 
-### RailsCasts list of favourite gems:
+### RailsCasts List of Favourite Gems
 
   * JavaScript: [jQuery](http://jquery.com/) with [jquery-rails](https://github.com/indirect/jquery-rails)
   * Pagination: [Kaminari](https://github.com/amatsuda/kaminari)
