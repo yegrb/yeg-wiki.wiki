@@ -1,7 +1,7 @@
 An Introduction to Ruby
 ------------------------
 
-This gets it [[own page|introducing Ruby]].
+This gets it [[own page|Introduction to Ruby]].
 
 
 Ruby Books
