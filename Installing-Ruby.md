@@ -13,7 +13,7 @@ After you've installed RVM, you can install Ruby 1.9.2 with:
 This will download the source code for Ruby, compile and install it. Be prepared to wait a few minutes if you're using a slower computer. That's it, you're ready to go!
 
 ### RVM Support
-If you run into errors while installing RVM, first run a Google search. Chances are there others who have run into the same problem. If your Google searches don't resolve your problem, you can ask Wayne E Seguin (the creator of RVM). Visit http://rvm.beginrescueend.com/support/irc/ for more information. Wayne is a very friendly guy who is actually on IRC constantly and loves helping people install and use RVM. If your problem ends up being with the RVM source code, he will (usually) fix it and push up new source code to Git while he talks to you on RVM. Awesome. 
+If you run into errors while installing RVM, first run a Google search. Chances are there others who have run into the same problem. If your Google searches don't resolve your problem, ask a Ruby friend. If that still leaves you high and dry, you can ask Wayne E Seguin (the creator of RVM). Visit http://rvm.beginrescueend.com/support/irc/ for more information. Wayne is a very friendly guy who is actually on IRC constantly and loves helping people install and use RVM. If your problem ends up being with the RVM source code, he will (usually) fix it and push up new source code to Git while he talks to you on RVM. Awesome. 
 
 ## Installing Ruby on Ubunutu Linux
 
