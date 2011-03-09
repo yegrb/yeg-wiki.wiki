@@ -20,7 +20,7 @@
 
 ### Must-have Gems
 
-  * [Annotate](https://github.com/ctran/annotate)
+  * [Annotate](http://rubygems.org/gems/annotate)
 
 ### Productivity Gems
 
