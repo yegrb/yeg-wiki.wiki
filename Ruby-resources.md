@@ -1,3 +1,9 @@
+An Introduction to Ruby
+------------------------
+
+This gets it [[own page|introducing Ruby]].
+
+
 Ruby Books
 -------------------
 * [[The Well Grounded Rubyists|http://www.manning.com/black2/]] - a great introduction to ruby 1.9 and a good refresher for experienced rubyists
