@@ -1,3 +1,5 @@
+Follow the directions below to setup Ruby and Rails on your box. Once you're up and running you should go get [[introduced to Ruby|introduction to ruby]]!
+
 ## Installing Ruby on Mac OS X
 
 Mac OS X ships with Ruby pre-installed, however it's an older version that's out-dated for most people's uses. It's also missing some components neccesary to run Rails out of the box.
