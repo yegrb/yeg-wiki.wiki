@@ -12,4 +12,4 @@
 * Monitoring: [God](http://ruby-toolbox.com/categories/server_monitoring.html)
 * Server: [Passenger](http://www.modrails.com/)
 
-(Above list borrowed by Ryan Bates's favorite gems list: https://gist.github.com/855294)
+(Above list borrowed from [Ryan Bates's favorite gems list](https://gist.github.com/855294))
