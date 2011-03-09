@@ -28,4 +28,11 @@ Installing Ruby on Windows used to be a challenge, however there any now two exc
 
 Note that one of the jRuby installers also includes Java if you don't have it already installed.
 
-You can also use the Rails Installer for Windows. This is a new project headed up by the folks at Engine Yard - particularly by Wayne E Seguin (the creator of RVM for OSX) and Dr. Nic. Rails Installer for Windows will get you quickly setup with Ruby 1.8.7, Rails 3.0.3, Git 1.7.3.1, Sqlite 3.7.3, and a DevKit. [[http://railsinstaller.org/]]
+### Windows Rails Installer: install Ruby, Rails, Git, and SQLite together
+[[http://railsinstaller.org/]]
+You can also use the Rails Installer for Windows. This is a new project headed up by the folks at Engine Yard - particularly by Wayne E Seguin (the creator of RVM for OSX) and Dr. Nic. Rails Installer for Windows will get you quickly setup with:
+* Ruby 1.8.7
+* Rails 3.0.3
+* Git 1.7.3.1
+* Sqlite 3.7.3
+* DevKit
