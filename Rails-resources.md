@@ -35,3 +35,4 @@
 
   * The missing Rails association: [Has Many Polymorphs](https://github.com/kronn/has_many_polymorphs)
   * User information by IP with [Geo Location](https://github.com/chrisyour/geo_location)
+  * Easy access to you're user's [Browser](https://github.com/chrisyour/browser) information
