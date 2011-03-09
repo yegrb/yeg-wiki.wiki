@@ -24,15 +24,14 @@
 
 ### Must-have Gems
 
-  * [Annotate](http://rubygems.org/gems/annotate)
+  * Generate schema information in each model.rb file with [Annotate](http://rubygems.org/gems/annotate)
 
 ### Productivity Gems
 
-  * [Compass](http://compass-style.org)
-  * [Sass](http://sass-lang.com)
-  * [Haml](http://haml-lang.com)
+  * Write smart CSS with [Compass](http://compass-style.org) and [Sass](http://sass-lang.com)
+  * Simplify your views with [Haml](http://haml-lang.com)
 
 ### Other Gems
 
-  * [Has Many Polymorphs](https://github.com/kronn/has_many_polymorphs)
-  * [Geo Location](https://github.com/chrisyour/geo_location)
+  * The missing Rails association: [Has Many Polymorphs](https://github.com/kronn/has_many_polymorphs)
+  * User information by IP with [Geo Location](https://github.com/chrisyour/geo_location)
