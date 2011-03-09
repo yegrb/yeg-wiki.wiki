@@ -12,18 +12,3 @@ If you're interested in learning Ruby quickly and without installing anything th
 When you're ready for something more advanced you can either turn to a book like [[The Well Grounded Rubyist|http://www.manning.com/black2/]], or the slightly unusual favourite [[Why's Poignant Guide|http://mislav.uniqpath.com/poignant-guide/]]. If you enjoy learning by doing then [[RubyKoans.org|http://rubykoans.com/]] is a great resource that teaches you from the terminal.
 
 Once you've got the basics covered I suggest heading to our [[Ruby resources]] page for some more advanced material. Questions are also always welcome on [[our mailing list|https://groups.google.com/forum/#!forum/yegrb]] and in [[the #yegrb IRC channel on Freenode|http://webchat.freenode.net/?channels=yegrb&uio=d4]]. Remember to share an example of your code if you want a specific answer. You can use [[Github's Gists|https://gist.github.com/]] to share long code snippets.
-
-Learning Ruby on Rails
------------------------
-
-### Rails for Zombies
-Jump right in and register for a free account at [Rails for Zombies](http://railsforzombies.com). It's a fun way to get your feet wet with Rails. It doesn't even require you to have it installed. It's all online. Give it a go.
-
-### RailsCasts.com
-[RailsCasts](http://railscasts.com) is a free website that features hundreds of free Rails screencasts with a new screencast added every week.
-
-### Rails Tutorial
-[The Rails Tutorial](http://ruby.railstutorial.org) provides a well-rounded introduction to Rails 3. You can view the book online for free, buy the physical book online, purchase a downloadable PDF, or buy 15 hours of screencasts.
-
-### The Rails 3 Way
-[The Rails 3 Way](http://tr3w.com) by Obie Fernandez is for intermediate Rails developers that want more knowledge. A great read.
