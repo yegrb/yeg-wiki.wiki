@@ -18,7 +18,13 @@
 
 (Above list borrowed from [Ryan Bates's favourite gems list](https://gist.github.com/855294))
 
-### Other Gems that come in handy from time to time
+### Productivity Gems
+
+  * [Compass](http://compass-style.org)
+  * [Sass](http://sass-lang.com)
+  * [Haml](http://haml-lang.com)
+
+### Other Gems
 
   * [Has Many Polymorphs](https://github.com/kronn/has_many_polymorphs)
   * [Geo Location](https://github.com/chrisyour/geo_location)
