@@ -1,5 +1,9 @@
 ## Ruby and Rails Gems
 
+* [Ruby Gems](http://rubygems.org)
+
+### RailsCasts list of favourite gems:
+
 * JavaScript: [jQuery](http://jquery.com/) with [jquery-rails](https://github.com/indirect/jquery-rails)
 * Pagination: [Kaminari](https://github.com/amatsuda/kaminari)
 * Testing: [RSpec](http://relishapp.com/rspec), [Cucumber](http://cukes.info/) and [Capybara](https://github.com/jnicklas/capybara)
@@ -12,4 +16,4 @@
 * Monitoring: [God](http://ruby-toolbox.com/categories/server_monitoring.html)
 * Server: [Passenger](http://www.modrails.com/)
 
-(Above list borrowed from [Ryan Bates's favorite gems list](https://gist.github.com/855294))
+(Above list borrowed from [Ryan Bates's favourite gems list](https://gist.github.com/855294))
