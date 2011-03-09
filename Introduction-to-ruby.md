@@ -1,0 +1,19 @@
+Many people come to Ruby through [[Ruby on Rails|http://rubyonrails.org]]. That's a great way to get started, but unless you understand the Ruby syntax it can seem like there's a lot of "magic" going on in your code. If you want to really understand what's happening you need to understand Ruby. It's not as hard as you might think and the Rails "magic" will start to make sense once you do.
+
+If you haven't already you may want to [[install Ruby|installing Ruby]] before you go any further.
+
+Learning Ruby
+---------------
+
+There are lots of sites on the web that already teach you Ruby. Instead of making another one, we've tried to highlight some of the best.
+
+If you're interested in learning Ruby quickly and without installing anything then [[tryruby.org]] is the place to start. In about 15 minutes it will guide you through using the interactive ruby console (irb), and some of the basic syntax.
+
+When you're ready for something more advanced you can either turn to a book like [[The Well Grounded Rubyist|http://www.manning.com/black2/]], or the slightly unusual favourite [[Why's Poignant Guide|http://mislav.uniqpath.com/poignant-guide/]]. If you enjoy learning by doing then [[RubyKoans.org]] is a great resource that teaches you from the terminal.
+
+Once you've got the basics covered I suggest heading to our [[Ruby resources]] page for some more advanced material. Questions are also always welcome on [[our mailing list|https://groups.google.com/forum/#!forum/yegrb]] and in [[the #yegrb IRC channel on Freenode|http://webchat.freenode.net/?channels=yegrb&uio=d4]]. Remember to share an example of your code if you want a specific answer. You can use [[Github's Gists|https://gist.github.com/]] to share long code snippets.
+
+Learning Ruby on Rails
+-----------------------
+
+Coming soon.
