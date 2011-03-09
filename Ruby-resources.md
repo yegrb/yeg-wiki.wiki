@@ -3,7 +3,6 @@ An Introduction to Ruby
 
 This gets it [[own page|Introduction to Ruby]].
 
-
 Ruby Books
 -------------------
 * [[The Well Grounded Rubyists|http://www.manning.com/black2/]] - a great introduction to ruby 1.9 and a good refresher for experienced rubyists
@@ -25,3 +24,7 @@ Screencasts
 * [[railscasts.com|http://railscasts.com]] - learn rails the easy way, by watching an expert in these handy (and *free*) screencasts
 * [[railstutorial.org|http://railstutorial.org/]] - these screencasts are 15 hours peering over the shoulder of a professional Ruby developer
 * [[Ruby on Rails screencast gallery|http://rubyonrails.org/screencasts]] - a gallery of Ruby and Rails screencasts maintained by the Rails project
+
+Ruby on Rails
+---------------
+This gets [[a page of it's own|Rails Resources]].
