@@ -31,7 +31,22 @@ Pragmatic Programmers come through again with some great [[directions for instal
 
 Installing Ruby on Windows used to be a challenge, however there any now two excellent options that make this process painless.
 
- * [RubyInstaller.org](http://rubyinstaller.org/)
+### RubyInstaller.org (recommended)
+
+The [[Rails Installer for Windows|http://rubyinstaller.org/]] is a new project headed up by the folks at Engine Yard - particularly by Wayne E Seguin (the creator of RVM) and Dr. Nic. Rails Installer for Windows will get you quickly setup with:
+
+* Ruby 1.9.2
+* Rails 3.0.3
+* Git 1.7.3.1
+* SQLite 3.7.3
+* DevKit
+
+Download and follow the directions on their site to get started. We're encouraging members to use Ruby 1.9.2, though Ruby 1.8.7 is also available.
+
+### jRuby
+
+As the name implies [[jRuby|http://jruby.org]] provides Ruby a home on top of the Java Runtime Environment. It's quick to install and we recommend you get the Ruby 1.9.2 release. This doesn't include Rails, git or a database which will all need to be installed separately.
+
  * [jRuby](http://jruby.org/download)
 
 Note that one of the jRuby installers also includes Java if you don't have it already installed.
