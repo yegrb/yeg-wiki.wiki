@@ -18,6 +18,10 @@
 
 (Above list borrowed from [Ryan Bates's favourite gems list](https://gist.github.com/855294))
 
+### Must-have Gems
+
+  * [Annotate](https://github.com/ctran/annotate)
+
 ### Productivity Gems
 
   * [Compass](http://compass-style.org)
