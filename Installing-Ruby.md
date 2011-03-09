@@ -37,5 +37,5 @@ You can also use the Rails Installer for Windows. This is a new project headed u
  * Ruby 1.8.7
  * Rails 3.0.3
  * Git 1.7.3.1
- * Sqlite 3.7.3
+ * SQLite 3.7.3
  * DevKit
