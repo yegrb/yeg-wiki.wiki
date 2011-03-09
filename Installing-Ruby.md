@@ -1,4 +1,10 @@
-## Installing Ruby on OSX
+## Installing Ruby on Mac OS X
+
+Mac OS X ships with Ruby pre-installed, however it's an older version that's out-dated for most people's uses. It's also missing some components neccesary to run Rails out of the box.
+
+The best directions we've found for install Ruby and Rails are from [[the Pragmatic Programmer|http://pragmaticstudio.com/homework/rails/mac]]. You can also follow our directions below for the quick and dirty guide.
+
+### Installing Ruby with RVM
 
 The Ruby Version Manager, or RVM, is by far the best way to install Ruby on your Apple computer. RVM allows you to quickly install multiple versions of Ruby on your computer and can be installed with one command:
 
@@ -13,11 +19,11 @@ After you've installed RVM, you can install Ruby 1.9.2 with:
 This will download the source code for Ruby, compile and install it. Be prepared to wait a few minutes if you're using a slower computer. That's it, you're ready to go!
 
 ### RVM Support
-If you run into errors while installing RVM, first run a Google search. Chances are there others who have run into the same problem. If your Google searches don't resolve your problem, ask a Ruby friend. If that still leaves you high and dry, you can ask Wayne E Seguin (the creator of RVM). Visit [[http://rvm.beginrescueend.com/support/irc/]] for more information. Wayne is a very friendly guy who is actually on IRC constantly and loves helping people install and use RVM. If your problem ends up being with the RVM source code, he will (usually) fix it and push up new source code to Git while he talks to you on RVM. Awesome. 
+If you run into errors while installing RVM, first run a Google search. Chances are there others who have run into the same problem. If your Google searches don't resolve your problem, ask a Ruby friend. If that still leaves you high and dry, you can ask Wayne E Seguin (the creator of RVM). Visit [[http://rvm.beginrescueend.com/support/irc/]] for more information. Wayne is a very friendly guy who is actually on IRC constantly and loves helping people install and use RVM. If your problem ends up being with the RVM source code, he will (usually) fix it and push up new source code to Git while he talks to you on RVM. Awesome.
 
-## Installing Ruby on Ubunutu Linux
+## Installing Ruby on Ubuntu Linux
 
-
+Pragmatic Programmers come through again with some great [[directions for installing Ruby and Rails on Ubuntu|http://pragmaticstudio.com/homework/rails/linux]].
 
 ## Installing Ruby on Windows
 
@@ -27,15 +33,3 @@ Installing Ruby on Windows used to be a challenge, however there any now two exc
  * [jRuby](http://jruby.org/download)
 
 Note that one of the jRuby installers also includes Java if you don't have it already installed.
-
-### Windows Rails Installer: install Ruby, Rails, Git, and SQLite together
-
- * [RailsInstaller.org](http://railsinstaller.org)
-
-You can also use the Rails Installer for Windows. This is a new project headed up by the folks at Engine Yard - particularly by Wayne E Seguin (the creator of RVM for OSX) and Dr. Nic. Rails Installer for Windows will get you quickly setup with:
-
- * Ruby 1.8.7
- * Rails 3.0.3
- * Git 1.7.3.1
- * SQLite 3.7.3
- * DevKit
