@@ -78,3 +78,11 @@ Note that one of the jRuby installers also includes Java if you don't have it al
 To run jRuby in Ruby 1.9 mode (the current default is to run in Ruby 1.8 mode), you can use the `--1.9` flag like so:
 
     jruby --1.9 -e 'puts "Hello, World!"'
+
+Most of the Ruby commands should be run with jRuby's standalone script flag (`-S`) to ensure that you are not running the normal ruby interpreter.
+
+#### Installing Rails
+
+Simply:
+
+    jruby -S gem install rails
