@@ -69,8 +69,12 @@ The `gem cleanup` will remove any old gems that have newer versions installed.
 
 ### jRuby
 
-As the name implies [[jRuby|http://jruby.org]] provides Ruby a home on top of the Java Runtime Environment. It's quick to install and we recommend you get the Ruby 1.9.2 release. This doesn't include Rails, git or a database which will all need to be installed separately.
+As the name implies [[jRuby|http://jruby.org]] provides Ruby a home on top of the Java Runtime Environment. It's quick to install and we recommend you get the latest release with is 1.6.0.RC3. This doesn't include Rails, git or a database which will all need to be installed separately.
 
  * [jRuby](http://jruby.org/download)
 
 Note that one of the jRuby installers also includes Java if you don't have it already installed.
+
+To run jRuby in Ruby 1.9 mode (the current default is to run in Ruby 1.8 mode), you can use the `--1.9` flag like so:
+
+    jruby --1.9 -e 'puts "Hello, World!"'
