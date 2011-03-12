@@ -52,7 +52,20 @@ The [[Rails Installer for Windows|http://railsinstaller.org/]] is a new project 
 
 Download and follow the directions on their site to get started.
 
-There seems to be issues with Rails Installer not delivering a certificate authority bundle for SSL. This leads to problems interacting with SSL websites in your ruby code. You can fix this problem by following these [[instructions|https://gist.github.com/867550]].
+There seems to be issues with Rails Installer not delivering a certificate authority bundle for SSL. This leads to problems interacting with SSL websites in your Ruby code. You can fix this problem by following these [[instructions|https://gist.github.com/867550]].
+
+#### Update Rubygems and Rails Gem
+
+The Ruby community often moves at a lightning pace, so it's very possible that your fresh Rails Installer installation is already a bit out-of-date. You can update your Rubygems to current by opening a command prompt and typing:
+
+    gem update --system
+
+To update to the latest stable Rails gem, run:
+
+    gem update rails
+    gem cleanup
+
+The `gem cleanup` will remove any old gems that have newer versions installed.
 
 ### jRuby
 
