@@ -22,6 +22,11 @@ This will download the source code for Ruby, compile and install it. Be prepared
 
     rvm 1.9.2 --default
 
+You can now switch in to ruby-1.9.2 and install the rails gem:
+
+    rvm 1.9.2
+    gem install rails
+
 That's it, you're ready to go!
 
 ### RVM Support
