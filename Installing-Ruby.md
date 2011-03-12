@@ -41,7 +41,9 @@ The [[Rails Installer for Windows|http://railsinstaller.org/]] is a new project 
 * SQLite 3.7.3
 * DevKit
 
-Download and follow the directions on their site to get started. We're encouraging members to use Ruby 1.9.2, though Ruby 1.8.7 is currently the only available option provided with Rails Installer.
+Download and follow the directions on their site to get started.
+
+There seems to be issues with Rails Installer not delivering a certificate authority bundle for SSL. This leads to problems interacting with SSL websites in your ruby code. You can fix this problem by following these [[instructions|https://gist.github.com/867550]].
 
 ### jRuby
 
