@@ -41,6 +41,7 @@ You have a firm grasp of the JavaScript language and now you want to step up you
 * [[Pragmatic Guide to JavaScript|http://www.amazon.com/gp/product/1934356670?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=1934356670]]
 * [[Pro JavaScript Techniques|http://www.amazon.com/gp/product/1590597273?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=1590597273]]
 * [[Secrets of the JavaScript Ninja|http://www.amazon.com/gp/product/193398869X?ie=UTF8&tag=rebasbl-20&linkCode=as2&camp=1789&creative=390957&creativeASIN=193398869X]]
+* [[JavaScript Garden|http://bonsaiden.github.com/JavaScript-Garden/]] - Understand JavaScripts unique quirks and edge-cases.
 
 God Mode Reading
 ================
