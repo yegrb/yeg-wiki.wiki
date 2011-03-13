@@ -36,6 +36,14 @@ If you run into errors while installing RVM, first run a Google search. Chances 
 
 Pragmatic Programmers come through again with some great [[directions for installing Ruby and Rails on Ubuntu|http://pragmaticstudio.com/homework/rails/linux]].
 
+The quick guide is:
+
+    sudo apt-get install build-essential zlib1g-dev libssl-dev libreadline5-dev libsqlite3-dev
+    bash < <( curl http://rvm.beginrescueend.com/releases/rvm-install-head )
+    echo [[ -s \"\$HOME/.rvm/scripts/rvm\" ]] \&\& source \"\$HOME/.rvm/scripts/rvm\" >> ~/.bashrc
+    source ~/.bashrc
+    rvm install ree-1.8.7-2011.03
+
 ## Installing Ruby on Windows
 
 Installing Ruby on Windows used to be a challenge, however there any now two excellent options that make this process painless.
