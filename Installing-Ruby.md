@@ -46,7 +46,7 @@ The quick guide is:
 
 ## Installing Ruby on Windows
 
-Installing Ruby on Windows used to be a challenge, however there any now two excellent options that make this process painless.
+Installing Ruby on Windows used to be a challenge, however there are now two excellent options that make this process painless.
 
 ### RubyInstaller.org (recommended)
 
