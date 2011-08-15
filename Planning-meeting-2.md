@@ -37,6 +37,7 @@ _This was a discussion of what went well and should be repeated next year._
 
 * didn't seem to be enough retention of people between events
 * should be a more consistent format for each meetup
+  * describe this format somewhere accessable
 * should more clearly identify skill level for each talk
 
 * Make sharing jobs and candidates simpler
@@ -46,6 +47,7 @@ _This was a discussion of what went well and should be repeated next year._
   * seems like the site is struggling with load
   * a good tool, but it's not working like it was 6 months ago
   * will need to explore more stable options
+* Announce drinks in the meetup announcements, and at the end of each meetup so people who can make the meetup can still attend
 
 # Ideas
 
@@ -54,3 +56,31 @@ _This was a discussion of what went well and should be repeated next year._
 * Have a demo (like DemoCamp) during each meetup
   * shows what people are working on in Edmonton
 * Integrate a job posting board into the website
+* Have more themed talks
+  * local demo
+  * ruby recap
+  * ruby news
+  * gem of the month
+  * question of the month
+    * ask one meeting in advance so there's time to prepare a good answer
+  * monthly YEGrb project update
+    * describe what people can help with this month
+* bring back introductions at the start of the meeting
+  * name, company, one question
+  * it's a great ice breaker
+* Code Joe's
+  * a bunch of people already get together semi-regularly to program or OJ's Varsity on Sunday afternoons
+  * we could promote this and make it accessible to more YEGrb members
+* Improve YEGrb's visibility in the broader community
+  * are we trying to get the attention of Rubyists outside Edmonton, or non-Rubyists in Edmonton?
+  * create a high profile project or event
+  * run more cross promoted events with other organizations
+* Lot's of interest in some sort of Ruby project coordinated through YEGrb
+* Run a RailsCamp or other larger event
+* Get shirts
+* Run a logo contest
+* Ruby Book club
+* Make talk planning more communal and collaborative
+  * Put talk slots on wiki so people can sign up themselves
+  * Have a set number of beginner and advanced talks
+* Have hackups on a different week night than meetup for people who can't do Tuesdays
