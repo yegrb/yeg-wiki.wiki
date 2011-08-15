@@ -1,4 +1,4 @@
-**DRAFT: These are long so I'm saving them as I type. I'll remove this when I'm done.**
+_What follows are notes from our second planning meeting. The objective was the get feedback on how things went last year, and set some goals for next year._
 
 # What worked last year
 
@@ -85,7 +85,7 @@ _This was a discussion of what went well and should be repeated next year._
   * Have a set number of beginner and advanced talks
 * Have hackups on a different week night than meetup for people who can't do Tuesdays
 
-# Action Items
+# Goals for next year
 * Find a hackup coordinator
   * needs to be available to coordinate hackups at least once a month
   * we can use space at the university or find a space somewhere else
@@ -96,3 +96,5 @@ _This was a discussion of what went well and should be repeated next year._
   * coordinate the work of other YEGrb members
 * Create a section on the wiki to coordinate talks for each meetup
 * Add a description of the meetup format to the website
+* Challenge new members to do talks
+  * this will need to be explored more
