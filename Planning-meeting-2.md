@@ -31,14 +31,21 @@ _This was a discussion of what went well and should be repeated next year._
   * we know this is an area we need to do better in
   * we'd like someone to step up and take charge of organizing the hackups
   * If you're interested email mark@yegrb.com or reply @yegrb on Twitter
+  * could move them online
+  * collaborate around a GitHub repo (yegrb already has one of these)
+  * hackups are mainly about having a chance to program with others
 
 * didn't seem to be enough retention of people between events
 * should be a more consistent format for each meetup
 * should more clearly identify skill level for each talk
 
 * Make sharing jobs and candidates simpler
-  * perhaps integrate it with the website
-* 
+  * integrate it with the website?
+  * include a directory of members
+* convore
+  * seems like the site is struggling with load
+  * a good tool, but it's not working like it was 6 months ago
+  * will need to explore more stable options
 
 # Ideas
 
@@ -46,3 +53,4 @@ _This was a discussion of what went well and should be repeated next year._
 * Challenge people who haven't done a talk to try doing one
 * Have a demo (like DemoCamp) during each meetup
   * shows what people are working on in Edmonton
+* Integrate a job posting board into the website
