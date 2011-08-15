@@ -1,0 +1,48 @@
+**DRAFT: These are long so I'm saving them as I type. I'll remove this when I'm done.**
+
+# What worked last year
+
+_This was a discussion of what went well and should be repeated next year._
+
+* Build Night
+  * this was a good attempt at outreach to the broader community
+* Ruby news recap
+  * handy summary of news, gems
+  * helps to have it on the blog later too
+* Having talks on JavaScript, and other topics that aren't Ruby but are of interest to Ruby developers
+* A good way to meet people
+  * drinks afterwards are especially good for this
+* Meetup is a way to find and share jobs
+* shows Ruby in Edmonton
+* we had lots of success getting good content onto the wiki
+
+# What didn't work
+
+* There were some events which conflicted with peoples schedules
+  * unfortunately, this is always going to be the case
+  * we'd like to find a member to take charge of archiving and sharing talks
+  * talk to mark@yegrb.com if you're interested
+
+* some talks went to long
+  * in-depth talks should be moved to non-meetup nights
+  * need to enforce stricter time limits (10 minutes talk / 5 minutes questions)
+
+* not enough hackups
+  * we know this is an area we need to do better in
+  * we'd like someone to step up and take charge of organizing the hackups
+  * If you're interested email mark@yegrb.com or reply @yegrb on Twitter
+
+* didn't seem to be enough retention of people between events
+* should be a more consistent format for each meetup
+* should more clearly identify skill level for each talk
+
+* Make sharing jobs and candidates simpler
+  * perhaps integrate it with the website
+* 
+
+# Ideas
+
+* Having beginner / advanced talks clearly identified in advance
+* Challenge people who haven't done a talk to try doing one
+* Have a demo (like DemoCamp) during each meetup
+  * shows what people are working on in Edmonton
