@@ -4,4 +4,5 @@ Prior to each meeting an agenda is posted which we'll go through at the meeting.
 
 Upcoming Meetings
 ------------------------------
+* [[Planning Meeting 2]] - Aug 11, 2011
 * [[Planning Meeting 1]] - Dec 7th, 2010
