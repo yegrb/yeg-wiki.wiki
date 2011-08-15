@@ -84,3 +84,15 @@ _This was a discussion of what went well and should be repeated next year._
   * Put talk slots on wiki so people can sign up themselves
   * Have a set number of beginner and advanced talks
 * Have hackups on a different week night than meetup for people who can't do Tuesdays
+
+# Action Items
+* Find a hackup coordinator
+  * needs to be available to coordinate hackups at least once a month
+  * we can use space at the university or find a space somewhere else
+  * reply to @yegrb on twitter, or email mark@yegrb.com if you're interested
+* Find a project coordinator
+  * they'll be in charge of selecting a project
+  * giving updates on the project to the group throughout the year
+  * coordinate the work of other YEGrb members
+* Create a section on the wiki to coordinate talks for each meetup
+* Add a description of the meetup format to the website
