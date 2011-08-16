@@ -26,4 +26,8 @@ Each meetup wraps up with a five minute planning session during which we plan th
 
 ## Drinks
 
-Each night ends with drinks at Original Joe's Varsity on 109th Street. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
+The best part of the night for many of our members is after the talks are done, when we head to Original Joe's Varsity for food and drinks. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
+
+This is your chance to catch up with other members, ask the questions you couldn't during the talks, or maybe just relax after a tough demo.
+
+_If you'd like to know more about upcoming meetups you can see a list of them on our homepage. Hope to see you at YEGrb soon!_
