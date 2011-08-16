@@ -90,18 +90,22 @@ _These are those outrageous things we'd do if we had all the time in the world t
 * Have hackups on a different week night than meetup for people who can't do Tuesdays
 
 # Goals for next year
-* Find a hackup coordinator
-  * needs to be available to coordinate hackups at least once a month
-  * we can use space at the university or find a space somewhere else
-  * reply to @yegrb on twitter, or email mark@yegrb.com if you're interested
-* Find a project coordinator
-  * they'll be in charge of selecting a project
-  * giving updates on the project to the group throughout the year
-  * coordinate the work of other YEGrb members
-* Create a section on the wiki to coordinate talks for each meetup
-* Add a description of the meetup format to the website
-* Challenge new members to do talks
-  * this will need to be explored more
-* Arrange someone to run the Sept meetup
-  * Mark's away
+
+1. Find a hackup coordinator
+   * needs to be available to coordinate hackups at least once a month
+   * we can use space at the university or find a space somewhere else
+   * reply to @yegrb on twitter, or email mark@yegrb.com if you're interested
+1. Find a project coordinator
+   * they'll be in charge of selecting a project
+   * giving updates on the project to the group throughout the year
+   * coordinate the work of other YEGrb members
+1. Create a section on the wiki to coordinate talks for each meetup
+   * DONE! See our new [[Meetup Format]] and the list of meetups on the wiki [[home]].
+1. Add a description of the meetup format to the website
+   * DONE! See our new [[Meetup Format]] page.
+1. Challenge new members to do talks
+   * this will need to be explored more
+   * planning next months talks at the previous meetup may help with this
+1. Arrange someone to run the Sept meetup
+   * Mark's away
   * You can signup to talk at 
