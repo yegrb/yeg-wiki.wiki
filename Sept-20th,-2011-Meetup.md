@@ -1,0 +1,15 @@
+# Ruby News
+
+* ADD ALL THE NEWS FIT TO SHARE
+
+# Talks (10 minutes)
+
+1. Ruby Recap (Beginner)
+1. ADD YOUR NAME AND TOPIC TO TALK HERE (Advanced)
+1. ADD YOUR NAME AND TOPIC TO TALK HERE (Beginner)
+1. ADD YOUR NAME AND TOPIC TO TALK HERE (Advanced)
+
+# Demo (10 minutes)
+
+ADD YOUR NAME AND PROJECT DETAILS TO DEMO
+
