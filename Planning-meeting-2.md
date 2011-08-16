@@ -18,6 +18,8 @@ _This was a discussion of what went well and should be repeated next year._
 
 # What didn't work
 
+_This is discussion of things we won't do again, or would like to do differently next year._
+
 * There were some events which conflicted with peoples schedules
   * unfortunately, this is always going to be the case
   * we'd like to find a member to take charge of archiving and sharing talks
@@ -50,6 +52,8 @@ _This was a discussion of what went well and should be repeated next year._
 * Announce drinks in the meetup announcements, and at the end of each meetup so people who can make the meetup can still attend
 
 # Ideas
+
+_These are those outrageous things we'd do if we had all the time in the world to do them._
 
 * Having beginner / advanced talks clearly identified in advance
 * Challenge people who haven't done a talk to try doing one
@@ -98,3 +102,6 @@ _This was a discussion of what went well and should be repeated next year._
 * Add a description of the meetup format to the website
 * Challenge new members to do talks
   * this will need to be explored more
+* Arrange someone to run the Sept meetup
+  * Mark's away
+  * You can signup to talk at 
