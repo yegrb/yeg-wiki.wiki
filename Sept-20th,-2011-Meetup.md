@@ -12,3 +12,7 @@
 # Demo (10 minutes)
 
 CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
+
+# Attendees
+
+* Not Mark (I'm in Europe!)
