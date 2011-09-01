@@ -15,4 +15,5 @@ CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
 
 # Attendees
 
+* Fletcher, and currently entertaining ideas for a talk... ([@fnichol](https://twitter.com/fnichol))
 * Not Mark (I'm in Europe!)
