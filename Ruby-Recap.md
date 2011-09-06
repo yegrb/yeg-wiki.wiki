@@ -4,7 +4,7 @@ Every month we cover a basic Ruby or Rails topic at our meetup. We call this the
 
 ## Ideas
 
-* _How do I published a gem?_
+* _How do I publish a gem?_
 * _What is the difference between a proc, block and a lambda?_
 * _How do I add JavaScript unit tests to my Rails 3 project?_
 
