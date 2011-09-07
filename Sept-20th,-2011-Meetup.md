@@ -1,5 +1,6 @@
 # Ruby News
 
+* [Rails 3.1 stable release](http://weblog.rubyonrails.org/2011/8/31/rails-3-1-0-has-been-released)
 * Ben and Eugene are looking to hire Contract and Full-time RoR Developers
 
 # Talks (10 minutes)
