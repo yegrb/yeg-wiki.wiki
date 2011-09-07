@@ -1,7 +1,7 @@
 ### Ruby on Rails Web Application Developer
 
 **The Job:**
-We're looking for an experienced Ruby on Rails developer to help accelerate the launch of a product.  The core code-base for the project is in place, and we're quickly moving through iterations on features and could use an extra set of hands to move the work forward.
+We're looking for an Ruby on Rails developers to help accelerate the launch of a product.  The core code-base for the project is in place, and we're quickly moving through iterations on features and could use additional sets of hands to move the work forward.
 
 We are strongly Agile, and are using BDD using cucumber, TDD using Rspec, and regularly practice pair-programming.  Familiarity with this style of development is a plus.  
 
@@ -11,10 +11,12 @@ We're a small passionate team based in Edmonton, and consequently need someone w
 **Compensation:**
 Negotiable
 
-**Terms of Employment:**
-The position would be a one or two month contract, with potential to be extended into a full-time position.
-
 **Requirements**
-We are looking for someone with a strong background in Ruby and RoR development.  Your ability to be able to quickly onboard to a project built using standard RoR design is a must.  Experience with CSS, Javascript, and HTML5 are a plus.
+We are looking for intermediate or entry level developers, preferably with a background in Ruby and RoR development.  Your ability to be able to quickly onboard to a project built using standard RoR design is a must.  Experience with CSS, Javascript, and HTML5 are a plus.
+
+**Terms of Employment:**
+For an intermediate developer, we are looking for both contract (1 or 2 month) as well as full-time developers.
+For an entry-level developer we are looking to fill a full-time position.
+
 
 Please submit applications to ben@zittlau.ca
