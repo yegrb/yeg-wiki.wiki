@@ -11,7 +11,7 @@ We're a small passionate team based in Edmonton, and consequently need someone w
 **Compensation:**
 Negotiable
 
-**Requirements**
+**Requirements:**
 We are looking for intermediate or entry level developers, preferably with a background in Ruby and RoR development.  Your ability to be able to quickly onboard to a project built using standard RoR design is a must.  Experience with CSS, Javascript, and HTML5 are a plus.
 
 **Terms of Employment:**  
