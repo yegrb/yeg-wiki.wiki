@@ -1,7 +1,7 @@
 ### Ruby on Rails Web Application Developer
 
 **The Job:**
-We're looking for a Ruby on Rails developers to help accelerate the launch of a product.  The core code-base for the project is in place, and we're quickly moving through iterations on features and could use additional sets of hands to move the work forward.
+We're looking for Ruby on Rails developers to help accelerate the launch of a product.  The core code-base for the project is in place, and we're quickly moving through iterations on features and could use additional sets of hands to move the work forward.
 
 We are strongly Agile, and are using BDD using cucumber, TDD using Rspec, and regularly practice pair-programming.  Familiarity with this style of development is a plus.  
 
