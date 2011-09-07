@@ -1,6 +1,6 @@
 # Ruby News
 
-* CLICK "EDIT PAGE" AND ADD ALL THE NEWS FIT TO SHARE
+* Ben and Eugene are looking to hire Contract and Full-time RoR Developers
 
 # Talks (10 minutes)
 
