@@ -18,3 +18,4 @@ CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
 
 * Fletcher, and currently entertaining ideas for a talk... ([@fnichol](https://twitter.com/fnichol))
 * Not Mark (I'm in Europe!)
+* Dana Janssen - this will be my first time to a yegrb meetup. If you're reading this and never been to a meetup, you should come too! :)
