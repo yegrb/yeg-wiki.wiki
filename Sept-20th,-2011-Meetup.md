@@ -6,6 +6,7 @@
 # Talks (10 minutes)
 
 1. Ruby Recap (Beginner)
+   * How to add JavaScript tests to your app with the jasmine gem
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Beginner)
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
