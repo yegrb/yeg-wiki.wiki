@@ -7,7 +7,10 @@
 
 1. Ruby Recap (Beginner)
    * How to add JavaScript tests to your app with the jasmine gem
-1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
+1. Project Management Tools (Beginner)
+   * Just the basics: stories/issues/bugs.   
+   * What are people using? [Pivotal](https://www.pivotaltracker.com/)? [AgileZen](http://agilezen.com/)?  Anything else?
+   * A focus on Agile and small teams.   
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Beginner)
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
 
@@ -20,3 +23,4 @@ CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
 * Fletcher, and currently entertaining ideas for a talk... ([@fnichol](https://twitter.com/fnichol))
 * Not Mark (I'm in Europe!)
 * Dana Janssen - this will be my first time to a yegrb meetup. If you're reading this and never been to a meetup, you should come too! :)
+* Tom - unless Real Life gets in the way or it turns out I can't leave my kids [Home Alone](http://www.imdb.com/title/tt0099785/)
