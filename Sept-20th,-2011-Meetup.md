@@ -11,7 +11,7 @@
    * How to add JavaScript tests to your app with the jasmine gem
 1. Project Management Tools (Beginner)
    * Just the basics: stories/issues/bugs.   
-   * What are people using? [Pivotal](https://www.pivotaltracker.com/)? [AgileZen](http://agilezen.com/)?  Anything else?
+   * What are people using? [Pivotal](https://www.pivotaltracker.com/)? [AgileZen](http://agilezen.com/) [Trello](https://trello.com/) [JIRA](http://www.atlassian.com/software/jira/)?  Anything else?
    * A focus on Agile and small teams.   
 1. Proc, Bloc, and Lambda with @darkhelmetlive  (Beginner)
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
