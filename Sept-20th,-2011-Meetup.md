@@ -4,6 +4,7 @@
 * [Ben and Eugene are looking to hire Contract and Full-time RoR Developers](https://github.com/yegrb/yeg-wiki/wiki/RoR-Developer-Contract-Based-in-Edmonton)
 * jQuery 1.6.4 released
 * Mongodb 2 released
+* RailsRumble delayed until Sprint 2012
 
 # Talks (10 minutes)
 
