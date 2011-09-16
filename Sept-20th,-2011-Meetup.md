@@ -2,6 +2,8 @@
 
 * [Rails 3.1 stable release](http://weblog.rubyonrails.org/2011/8/31/rails-3-1-0-has-been-released)
 * [Ben and Eugene are looking to hire Contract and Full-time RoR Developers](https://github.com/yegrb/yeg-wiki/wiki/RoR-Developer-Contract-Based-in-Edmonton)
+* jQuery 1.6.4 released
+* Mongodb 2 released
 
 # Talks (10 minutes)
 
@@ -11,7 +13,7 @@
    * Just the basics: stories/issues/bugs.   
    * What are people using? [Pivotal](https://www.pivotaltracker.com/)? [AgileZen](http://agilezen.com/)?  Anything else?
    * A focus on Agile and small teams.   
-1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Beginner)
+1. Proc, Bloc, and Lambda with @darkhelmetlive  (Beginner)
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
 
 # Demo (10 minutes)
