@@ -21,6 +21,8 @@
 
 # Demo (10 minutes)
 
+* Daniel - [Tinderizer](http://tinderizer.com/) (jRuby, girl_friday, silly shelling out, web services)
+
 CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
 
 # Attendees
@@ -30,4 +32,4 @@ CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
 * Not Mark (I'm in Europe!)
 * Dana Janssen - this will be my first time to a yegrb meetup. If you're reading this and never been to a meetup, you should come too! :)
 * Tom - unless Real Life gets in the way or it turns out I can't leave my kids [Home Alone](http://www.imdb.com/title/tt0099785/). Should be able to do a quick demo of AgileZen.
-* Daniel - [LIKE A BOSS](http://instantboss.org/)
+* [Daniel](http://verboselogging.com/ - [LIKE A BOSS](http://instantboss.org/)
