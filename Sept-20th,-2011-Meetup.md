@@ -28,7 +28,7 @@ CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
 # Attendees
 
 * Sean
-* Fletcher, and currently entertaining ideas for a talk... ([@fnichol](https://twitter.com/fnichol))
+* Fletcher ([@fnichol](https://twitter.com/fnichol))
 * Not Mark (I'm in Europe!)
 * Dana Janssen - this will be my first time to a yegrb meetup. If you're reading this and never been to a meetup, you should come too! :)
 * Tom - unless Real Life gets in the way or it turns out I can't leave my kids [Home Alone](http://www.imdb.com/title/tt0099785/). Should be able to do a quick demo of AgileZen.
