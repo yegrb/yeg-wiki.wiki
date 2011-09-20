@@ -21,9 +21,7 @@
 
 # Demo (10 minutes)
 
-* [Daniel](http://verboselogging.com/) - [Tinderizer](http://tinderizer.com/) ([jRuby](http://jruby.org/), [girl_friday](https://github.com/mperham/girl_friday/), [Haskell](http://johnmacfarlane.net/pandoc/), [Readability](http://www.readability.com/))
-
-CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
+1. [Daniel](http://verboselogging.com/) - [Tinderizer](http://tinderizer.com/) ([jRuby](http://jruby.org/), [girl_friday](https://github.com/mperham/girl_friday/), [Haskell](http://johnmacfarlane.net/pandoc/), [Readability](http://www.readability.com/))
 
 # Attendees
 
