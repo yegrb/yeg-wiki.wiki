@@ -16,8 +16,8 @@
    * Demos:
      - Sean: JIRA/GreenHopper
    * A focus on Agile and small teams.   
-1. Proc, Bloc, and Lambda with @darkhelmetlive  (Beginner)
-1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
+1. Proc, Bloc, and Lambda with [@darkhelmetlive](https://twitter.com/darkhelmetlive)  (Beginner)
+1. Anyone else? CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Beginner/Moderate/Advanced)
 
 # Demo (10 minutes)
 
