@@ -5,6 +5,7 @@
 # Talks (10 minutes)
 
 1. Ruby Recap (Beginner)
+   * How to create a Ruby gem
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Beginner)
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
