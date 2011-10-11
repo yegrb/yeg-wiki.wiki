@@ -1,3 +1,6 @@
+**WHEN:** Oct 18 @ 18:30
+**WHERE:** 2-49, Computer Science Centre, University of Alberta
+
 # Ruby News
 
 * CLICK "EDIT PAGE" AND ADD ALL THE NEWS FIT TO SHARE
