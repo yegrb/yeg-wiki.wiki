@@ -9,7 +9,7 @@
 
 1. Ruby Recap (Beginner)
    * How to create a Ruby gem
-1. Twilio SMS Overview / Implementing Twilio SMS into a Rails app / Twilio Dashboard & Statistics
+1. Twilio SMS Overview / Implementing Twilio SMS into a Rails app / Twilio Dashboard & Statistics - Ryan Jones
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Beginner)
 1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
 
