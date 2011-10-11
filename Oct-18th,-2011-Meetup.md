@@ -1,4 +1,4 @@
-**WHEN:** Oct 18 @ 18:30  
+**WHEN:** Tuesday, Oct 18 @ 18:30  
 **WHERE:** 2-49, Computer Science Centre, University of Alberta
 
 # Ruby News
@@ -16,3 +16,7 @@
 # Demo (10 minutes)
 
 CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
+
+# Drinks
+
+We'll head to Original Joe's Varsity on 109th for food at drinks. If you can't make the talks then meet us here around 20:30.
