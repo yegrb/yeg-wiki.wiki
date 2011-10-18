@@ -29,6 +29,7 @@ TODO
 1. Future talk ideas?
    * advanced bundler
    * rbenv
+   * LocomotiveCMS — new, fresh, buggy, but promising tool for fast creation of simple websites
 
 # Drinks
 
