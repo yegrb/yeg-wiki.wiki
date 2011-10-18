@@ -21,9 +21,46 @@ Your application processes are defined in a Procfile. A Procfile has a very simp
 
 A simple Procfile looks like this:
 
-    greeter: ruby -e "puts 'Hello'"
-    time: date
+    greeter: ruby greeter.rb
+    terminator: ruby terminate.rb
+
+Now let's write those ruby files we're executing. In `greeter.rb` save:
+
+    while true do
+      sleep 1
+      puts "Greetings!"
+    end
+
+And save in `terminate.rb`:
+
+     sleep 5
+     puts "I'll be back!"
 
 We interact with foreman using the `foreman` command line interface. Verify the contents of your Procfile by entering:
 
     foreman check
+
+If all goes well you'll see the message:
+
+    valid procfile detected (greeter, time)
+
+This indicates Foreman processed your Procfile and found two processes called greeter and time.
+
+## Starting your application processes
+
+Launching the processes defined in your Procfile is easy. Just type:
+
+    foreman start
+
+Each process in the Procfile will spin up and output to the console in a different color. I can't show you the colours in this wiki but trust me this is colourful on the console:
+
+    15:16:08 greeter.1  | started with pid 2156
+    15:16:08 time.1     | started with pid 2157
+    15:16:08 time.1     | Tue 18 Oct 2011 15:16:08 MDT
+    15:16:08 greeter.1  | Hello
+    15:16:08 time.1     | process terminated
+    15:16:08 system     | sending SIGTERM to all processes
+
+The output of the processes is interleaved together but the colours make them easy to distinguish.
+
+## Exporting your 
