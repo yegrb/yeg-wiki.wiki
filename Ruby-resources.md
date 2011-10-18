@@ -3,6 +3,12 @@ An Introduction to Ruby
 
 This gets it [[own page|Introduction to Ruby]].
 
+Ruby Recaps
+-------------------
+Every month we go over a basic Ruby skill at the meetup.
+
+* [Managing application processes with the Formean gem](RubyRecap_ManagingProcessesWithForeman)
+
 Ruby Books
 -------------------
 * [[The Well Grounded Rubyists|http://www.manning.com/black2/]] - a great introduction to ruby 1.9 and a good refresher for experienced rubyists
