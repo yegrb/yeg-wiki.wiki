@@ -3,7 +3,7 @@
 
 # Ruby News
 
-* CLICK "EDIT PAGE" AND ADD ALL THE NEWS FIT TO SHARE
+* [Rails 3.1.1 released](http://weblog.rubyonrails.org/2011/10/7/ann-rails-3-1-1), stability, performance and bug fixes
 
 # Talks (10 minutes)
 
