@@ -84,3 +84,23 @@ You can export the contents of your Procfile to an inittab or upstart service on
     foreman export bluepill
 
 You can use the `-c` flag to control the number of processes, just like you did with `foreman start`.
+
+## Extra credit
+
+Sometimes you might have multiple Procfiles associated with a project. For example, I have a bunch of processes I only run on my Mac which Ubuntu users don't care about. In this case I use a second Procfile.mac and run it with:
+
+    foreman start -f Procfile.mac
+
+The `-f` flag works with all the foreman commands.
+
+You may also want to specify parameters like directory locations which are unique to your host. You can do so using the foreman environment file, `.env`. This file contains key:value pairs which are set as environmental variables you can access from the commands in your Procfile.
+
+For example, let's say you want to specify a different temporary directory depending on your host. Set the `TMP_DIR` variable in your `.env` file:
+
+    TMP_DIR=/tmp
+
+Now if we have Procfile which uses this environmental variable, call it Procfile.with_env, it will be able to use this environmental variable in the processes it defines.
+
+    echo: echo $TMP_DIR
+
+Note that for the time being, the `.env` on works when running foreman with `foreman start`. You'll need to either set these environmental variables yourself in production or add reasonable defaults to your processes. [This may be changing soon though](https://github.com/ddollar/foreman/commit/1c00d65f298f270aed6af749570db80f2365028a).
