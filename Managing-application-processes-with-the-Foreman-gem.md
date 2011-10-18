@@ -54,13 +54,33 @@ Launching the processes defined in your Procfile is easy. Just type:
 
 Each process in the Procfile will spin up and output to the console in a different color. I can't show you the colours in this wiki but trust me this is colourful on the console:
 
-    15:16:08 greeter.1  | started with pid 2156
-    15:16:08 time.1     | started with pid 2157
-    15:16:08 time.1     | Tue 18 Oct 2011 15:16:08 MDT
-    15:16:08 greeter.1  | Hello
-    15:16:08 time.1     | process terminated
-    15:16:08 system     | sending SIGTERM to all processes
+    15:42:21 greeter.1     | started with pid 6493
+    15:42:21 terminator.1  | started with pid 6494
+    15:42:22 greeter.1     | Greetings!
+    15:42:23 greeter.1     | Greetings!
+    15:42:24 greeter.1     | Greetings!
+    15:42:25 greeter.1     | Greetings!
+    15:42:26 terminator.1  | I'll be back!
+    15:42:26 greeter.1     | Greetings!
+    15:42:26 terminator.1  | process terminated
+    15:42:26 system        | sending SIGTERM to all processes
 
 The output of the processes is interleaved together but the colours make them easy to distinguish.
 
-## Exporting your 
+Notice that as soon as one process terminates, all of them terminate since it's assumed you require all of them to run your app.
+
+You can also specifiy the number of instances of a process to run using the `-c` flag:
+
+    foreman start -c greeter=2,terminator=0
+
+This will run two greeters but no terminator. You'll need to `CTRL + c` to stop this after you start it.
+
+## Exporting your processes
+
+You can export the contents of your Procfile to an inittab or upstart service on Linux, and a bluepill config on Mac OS X. Just try one of these commands:
+
+    foreman export inittab
+    foreman export upstart /etc/init
+    foreman export bluepill
+
+You can use the `-c` flag to control the number of processes, just like you did with `foreman start`.
