@@ -7,7 +7,7 @@ Ruby Recaps
 -------------------
 Every month we go over a basic Ruby skill at the meetup.
 
-* [Managing application processes with the Formean gem](RubyRecap_ManagingProcessesWithForeman)
+* [Managing application processes with the Formean gem](Managing-application-processes-with-the-Foreman-gem)
 
 Ruby Books
 -------------------
