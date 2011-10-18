@@ -83,7 +83,7 @@ You can export the contents of your Procfile to an inittab or upstart service on
     foreman export upstart /etc/init
     foreman export bluepill
 
-You can use the `-c` flag to control the number of processes, just like you did with `foreman start`.
+You can use the `-c` flag to control the number of processes, just like you did with `foreman start`. There are lots of other options you can specify to control the way your processes are exported, checkout the [Foreman manual](http://ddollar.github.com/foreman/#EXPORTING) for a list.
 
 ## Extra credit
 
