@@ -7,6 +7,7 @@
 * [Ruby Toolbox](https://www.ruby-toolbox.com/) has received a new look and some usability improvements
 * [Bundler 1.1 coming soon](http://patshaughnessy.net/2011/10/14/why-bundler-1-1-will-be-much-faster), promises to make your bundle installs much faster
 * [rbenv](https://github.com/sstephenson/rbenv) is an emerging alternative to [RVM](http://beginrescueend.com/). Watch for more coverage.
+* Facebook has launched [Facebook Developers HTML5 portal](http://developers.facebook.com/html5/) with coverage of _almost_ everything HTML5
 * Amir Barylko who spoke about using Capybara a few months ago, is offering YEGrb members a discount on his [Clojure training course](http://maventhought.com/?p=882). Mention YEGrb and get a discount.
 
 # Talks (10 minutes)
