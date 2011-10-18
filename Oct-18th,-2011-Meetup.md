@@ -17,7 +17,7 @@
 
 # House keeping
 
-1. Backbonejs Q&A with [Derick Bailey](http://lostechies.com/derickbailey/author/derickbailey/)
+1. [Backbonejs](http://documentcloud.github.com/backbone/) Q&A with [Derick Bailey](http://lostechies.com/derickbailey/author/derickbailey/)
    * votes for doing this instead of a normal meetup / votes for doing a seperate night and still doing meetup
 1. Future talk ideas?
    * advanced bundler
