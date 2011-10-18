@@ -31,6 +31,7 @@ TODO
    * advanced bundler
    * rbenv
    * LocomotiveCMS — new, fresh, buggy, but promising tool for fast creation of simple websites
+   * how to add documentation to MRI
 
 # Drinks
 
