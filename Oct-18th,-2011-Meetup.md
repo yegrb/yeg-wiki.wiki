@@ -15,6 +15,14 @@
 1. RubyConf recap with [@fnichol](http://twitter.com/fnichol) (Beginner)
 1. Managing application processes with Foreman (Advanced)
 
+# House keeping
+
+1. Backbonejs Q&A with [Derick Bailey](http://lostechies.com/derickbailey/author/derickbailey/)
+   * votes for doing this instead of a normal meetup / votes for doing a seperate night and still doing meetup
+1. Future talk ideas?
+   * advanced bundler
+   * rbenv
+
 # Drinks
 
 We'll head to Original Joe's Varsity on 109th for food at drinks. If you can't make the talks then meet us here around 20:30.
