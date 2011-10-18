@@ -9,6 +9,7 @@
 * [rbenv](https://github.com/sstephenson/rbenv) is an emerging alternative to [RVM](http://beginrescueend.com/). Watch for more coverage.
 * Facebook has launched [Facebook Developers HTML5 portal](http://developers.facebook.com/html5/) with coverage of _almost_ everything HTML5
 * Amir Barylko who spoke about using Capybara a few months ago, is offering YEGrb members a discount on his [Clojure training course](http://maventhought.com/?p=882). Mention YEGrb and get a discount.
+* RailscastsPro — 9$/mo for even more awesome screencasts, and revised episodes from Ryan Bates.
 
 # Talks (10 minutes)
 
