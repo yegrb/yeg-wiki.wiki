@@ -5,6 +5,7 @@
 
 * [Rails 3.1.1 released](http://weblog.rubyonrails.org/2011/10/7/ann-rails-3-1-1), stability, performance and bug fixes
 * [Ruby Toolbox](https://www.ruby-toolbox.com/) has received a new look and some usability improvements
+* [Bundler 1.1 coming soon](http://patshaughnessy.net/2011/10/14/why-bundler-1-1-will-be-much-faster), promises to make your bundle installs much faster
 
 # Talks (10 minutes)
 
