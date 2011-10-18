@@ -12,12 +12,8 @@
 1. Ruby Recap (Beginner)
    * How to create a Ruby gem
 1. Twilio SMS Overview / Implementing Twilio SMS into a Rails app / Twilio Dashboard & Statistics - Ryan Jones
-1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Beginner)
-1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
-
-# Demo (10 minutes)
-
-CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
+1. RubyConf recap with [@fnichol](http://twitter.com/fnichol) (Beginner)
+1. Managing application processes with Foreman (Advanced)
 
 # Drinks
 
