@@ -104,3 +104,11 @@ Now if we have Procfile which uses this environmental variable, call it Procfile
     echo: echo $TMP_DIR
 
 Note that for the time being, the `.env` on works when running foreman with `foreman start`. You'll need to either set these environmental variables yourself in production or add reasonable defaults to your processes. [This may be changing soon though](https://github.com/ddollar/foreman/commit/1c00d65f298f270aed6af749570db80f2365028a).
+
+## References
+
+Now that you know enough about foreman to get you started, check out these resources:
+
+ * [Foreman gem on GitHub](https://github.com/ddollar/foreman)
+ * [Foreman manual](http://ddollar.github.com/foreman/)
+ * [@ddollar's original post introducing Foreman](http://blog.daviddollar.org/2011/05/06/introducing-foreman.html)
