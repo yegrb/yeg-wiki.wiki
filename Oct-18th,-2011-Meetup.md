@@ -17,6 +17,7 @@
 1. Ruby Recap (Beginner)
    * [Managing application processes with the Foreman gem](Managing-application-processes-with-the-Foreman-gem)
 1. Twilio SMS Overview / Implementing Twilio SMS into a Rails app / Twilio Dashboard & Statistics - Ryan Jones
+   * Get the source and a copy of Ryan's presentation from his [GitHub repo](https://github.com/RyanonRails/twilio_example_rails).
 1. RubyConf recap with [@fnichol](http://twitter.com/fnichol) (Beginner)
    * Picks
      * "Algorithms" is not a four letter word
