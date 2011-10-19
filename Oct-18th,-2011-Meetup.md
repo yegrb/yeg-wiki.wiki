@@ -35,6 +35,10 @@
    * rbenv
    * LocomotiveCMS — new, fresh, buggy, but promising tool for fast creation of simple websites
    * how to add documentation to MRI
+   * doing CRUD AJAX with Rails and jQuery
+   * Sprockets
+   * HTTP Streaming (@RyanOnRails)
+   * MongoDB (@benzittlau)
 
 # Drinks
 
