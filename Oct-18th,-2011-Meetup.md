@@ -29,7 +29,8 @@
 # House keeping
 
 1. [Backbonejs](http://documentcloud.github.com/backbone/) Q&A with [Derick Bailey](http://lostechies.com/derickbailey/author/derickbailey/)
-   * votes for doing this instead of a normal meetup / votes for doing a seperate night and still doing meetup
+   * Do we do this instead of a normal meetup? Or make a seperate evening?
+   * voted to do this instead of the next meetup. Will contact Derick to see if he's available Nov 15th.
 1. Future talk ideas?
    * advanced bundler
    * the meaning of self
@@ -43,6 +44,8 @@
    * Ruby Implementations Overview: JRuby/Rubinius/MRI (@stormbrew)
    * Channel9.rb (@stormbrew's crazy ruby VM http://www.github.com/stormbrew/channel9.rb)
      * Or related: Crazy things in ruby you may not know about (eg. flip-flops) that I learned while implementing.
+
+**The next meetup is Tuesday Nov 15th @ 19:00. The next hackup is Monday Nov 7th @ 18:30.**
 
 # Drinks
 
