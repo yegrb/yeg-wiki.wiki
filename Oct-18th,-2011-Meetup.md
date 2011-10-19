@@ -18,6 +18,12 @@
    * [Managing application processes with the Foreman gem](Managing-application-processes-with-the-Foreman-gem)
 1. Twilio SMS Overview / Implementing Twilio SMS into a Rails app / Twilio Dashboard & Statistics - Ryan Jones
 1. RubyConf recap with [@fnichol](http://twitter.com/fnichol) (Beginner)
+   * Picks
+     * "Algorithms" is not a four letter word
+     * Services Inception with Ruby
+     * jRuby: Polyglot Heaven (integrating jRuby with Scala and Closure)
+   * Trends where fast tests, concurrency, and alternative implementations
+   * Need a Canadian contingent!
 
 # House keeping
 
