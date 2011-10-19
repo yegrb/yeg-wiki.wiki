@@ -31,6 +31,8 @@
 1. [Backbonejs](http://documentcloud.github.com/backbone/) Q&A with [Derick Bailey](http://lostechies.com/derickbailey/author/derickbailey/)
    * Do we do this instead of a normal meetup? Or make a seperate evening?
    * voted to do this instead of the next meetup. Will contact Derick to see if he's available Nov 15th.
+1. Thanks to Fletcher Nichol for bringing back a bag of Ruby shirts from his recent trip to RubyConf.
+   * **We'll be giving these away to speakers to say thank-you. Speak soon to get first pick!**
 1. Future talk ideas?
    * advanced bundler
    * the meaning of self
