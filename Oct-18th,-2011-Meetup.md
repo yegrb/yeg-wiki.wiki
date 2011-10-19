@@ -11,6 +11,7 @@
 * StartupEdmonton is launching [Skunkworks](http://www.startupedmonton.com/programs/skunkworksama/). It's goal is to turn large companies with specific needs into customers for local start-ups. [Register](http://startupedmonton.us2.list-manage.com/track/click?u=2377f4179be75c709aff59ed3&id=600e7a4e78&e=d9c59f227b) or contact [@camlinke](http://twitter.com/camlinke) for detais.
 * Amir Barylko who spoke about using Capybara a few months ago, is offering YEGrb members a discount on his [Clojure training course](http://maventhought.com/?p=882). Mention YEGrb and get a discount.
 * RailscastsPro — 9$/mo for even more awesome screencasts, and revised episodes from Ryan Bates.
+* We had a hackup at Original Joe's on Thanksgiving Monday. Much beer was drunk, and even a little code was written. The next hackup is Monday Nov 7th.
 
 # Talks (10 minutes)
 
