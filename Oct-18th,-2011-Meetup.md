@@ -31,6 +31,7 @@
    * votes for doing this instead of a normal meetup / votes for doing a seperate night and still doing meetup
 1. Future talk ideas?
    * advanced bundler
+   * the meaning of self
    * rbenv
    * LocomotiveCMS — new, fresh, buggy, but promising tool for fast creation of simple websites
    * how to add documentation to MRI
