@@ -39,6 +39,9 @@
    * Sprockets
    * HTTP Streaming (@RyanOnRails)
    * MongoDB (@benzittlau)
+   * Ruby Implementations Overview: JRuby/Rubinius/MRI (@stormbrew)
+   * Channel9.rb (@stormbrew's crazy ruby VM http://www.github.com/stormbrew/channel9.rb)
+     * Or related: Crazy things in ruby you may not know about (eg. flip-flops) that I learned while implementing.
 
 # Drinks
 
