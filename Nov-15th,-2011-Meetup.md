@@ -1,14 +1,13 @@
-# Ruby News
+# News
 
-* CLICK "EDIT PAGE" AND ADD ALL THE NEWS FIT TO SHARE
+* [jQuery 1.7 released](http://blog.jquery.com/2011/11/03/jquery-1-7-released/) - live() is deprecated, new promises and pub/sub support, faster
+* [jQuery is going on a diet](http://blog.jquery.com/2011/11/08/building-a-slimmer-jquery/) - lots more deprecations coming soon, looking for feedback on ways to slim down
+* 
 
-# Talks (10 minutes)
+## Upcoming Events
 
-1. Ruby Recap (Beginner)
-1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
-1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Beginner)
-1. CLICK "EDIT PAGE" AND ADD YOUR NAME AND TOPIC HERE (Advanced)
+* **Nov 22** - DemoCamp 16 at TELUS Centre on the UofA campus ([register](http://startupedmonton.us2.list-manage.com/track/click?u=2377f4179be75c709aff59ed3&id=29f08aacc3&e=d9c59f227b))
 
-# Demo (10 minutes)
+# Talk (60 minutes)
 
-CLICK "EDIT PAGE" AND ADD YOUR NAME AND PROJECT DETAILS TO DEMO
+There's only on talk this month. 
