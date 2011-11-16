@@ -6,6 +6,10 @@ This wiki is a place for YEGRB members to post all the information that doesn't 
  * __Work__ - find [[Ruby Jobs In Edmonton]] [[Ruby Jobs in Calgary]]
  * __Help Out__ - by [[volunteering]] or attending one of our [[planning meetings]]
 
+## Jobs
+
+* Yardstick is looking for a web designer
+
 Meetups
 ---------
 _We run a meetup on the third Tuesday of every month. Select a meetup below to register to talk, and to see who's already signed up. Each of our meetups follows a [[common format|Meetup Format]]._ 
