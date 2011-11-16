@@ -11,6 +11,10 @@
 * **Dec 5** - Founders & Funders ([register](http://startupedmonton.us2.list-manage1.com/track/click?u=2377f4179be75c709aff59ed3&id=d017c1610a&e=d9c59f227b))
 * **Dec 5** - YEGrb hackup at IdeaLoft ([YEGrb Calendar](https://www.google.com/calendar/b/0/embed?src=yegrb.com_4pmb3hc3jv4jc75jhodv6m2rkc@group.calendar.google.com&ctz=America/Edmonton&gsessionid=IoINPQIz3R5lqZbvpMldiw))
 
+## Jobs
+
+* Yardstick is looking for a web designer
+
 # Talk (60 minutes)
 
 There's only on talk this month.
