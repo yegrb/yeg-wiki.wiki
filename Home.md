@@ -17,6 +17,7 @@ _We run a meetup on the third Tuesday of every month. Select a meetup below to r
  * [[Sept 20th, 2011|Sept 20th, 2011 Meetup]]
  * [[Oct 18th, 2011|Oct 18th, 2011 Meetup]]
  * [[Nov 15th, 2011|Nov 15th, 2011 Meetup]]
+ * [[Dec 13th, 2011|Dec 13th, 2011 Meetup]]
  * [[Jan 17th, 2012|Jan 17th, 2012 Meetup]]
  * [[Feb 21st, 2012|Feb 21st, 2012 Meetup]]
  * [[Mar 20th, 2012|Mar 20th, 2012 Meetup]]
