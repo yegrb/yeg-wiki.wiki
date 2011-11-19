@@ -8,6 +8,14 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 Next up, we've got a five minute recap of the big Ruby news from the past month. We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
 
+## Upcoming events
+
+There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group.
+
+## Job announcements
+
+There's nothing better than landing a sweet Ruby job. Every month we share the latest Ruby and related job announcements with our members. If you're hiring Rubyists let us know!
+
 ## Ruby Recap
 
 This is a special 10-minute lighting talk covering a basic Ruby skill each months. Past recaps have covered topics like Rack, Bundler, and RVM. You'd be surprised at some of the tricks even expert Rubyists learn during these sessions.
@@ -19,6 +27,8 @@ The main part of each meetup is the lighting talks. We aim to have 2-3 of these.
 ## Demo
 
 Each month we challenge a local developer or company working with Ruby to demonstrate their project. The goal of this segment to to share the real applications being developed with Ruby in Edmonton. The project can be open or closed source, and companies are encouraged to demonstrate their products.
+
+## Talk ideas
 
 ## Wrap-up
 
