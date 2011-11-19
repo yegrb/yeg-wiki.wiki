@@ -10,6 +10,7 @@
 * **Nov 22** - DemoCamp 16 at TELUS Centre on the UofA campus ([register](http://startupedmonton.us2.list-manage.com/track/click?u=2377f4179be75c709aff59ed3&id=29f08aacc3&e=d9c59f227b))
 * **Dec 5** - Founders & Funders ([register](http://startupedmonton.us2.list-manage1.com/track/click?u=2377f4179be75c709aff59ed3&id=d017c1610a&e=d9c59f227b))
 * **Dec 5** - YEGrb hackup at IdeaLoft ([YEGrb Calendar](https://www.google.com/calendar/b/0/embed?src=yegrb.com_4pmb3hc3jv4jc75jhodv6m2rkc@group.calendar.google.com&ctz=America/Edmonton&gsessionid=IoINPQIz3R5lqZbvpMldiw))
+* **Dec 13** - YEGrb meetup. We've loved it ahead one week to accomodate Christmas.
 
 ## Jobs
 
@@ -17,8 +18,10 @@
 
 # Talk (60 minutes)
 
-There's only on talk this month.
+[Derick Bailey](https://plus.google.com/101060306397560578875/about) joined us via our new [Google+ page](https://plus.google.com/116923764087972001994/posts) to talk about using [backbone.js](http://documentcloud.github.com/backbone/) and to take questions. He's got lots more resources up available at [http://backbonetraining.net/resources](http://backbonetraining.net/resources), and he's [posted his presentation on GitHub](http://github.com/derickbailey/backbone.presentation) if you want to take another look at it.
 
+Derick also mentioned building simple Ruby RESTful API's using [the grape gem](https://github.com/intridea/grape). You can also find a list of [other API builder on the Ruby Toolbox](https://www.ruby-toolbox.com/categories/API_Builders).
+ 
 # House Keeping
 
 Do you want to meet Dec. 13th? or wait until January?
