@@ -13,7 +13,7 @@
 
 ## Jobs
 
-* Yardstick is looking for a web designer
+* [Yardstick Software is looking for a web designer](http://getyardstick.com/blog/archives/2011/11/14/were-hiringare-you-the-next-yardsticker/)
 
 # Talk (60 minutes)
 
