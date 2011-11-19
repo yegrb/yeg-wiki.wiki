@@ -24,4 +24,4 @@ Derick also mentioned building simple Ruby RESTful API's using [the grape gem](h
  
 # House Keeping
 
-We agreed to have a meetup on Tuesday Dec 13th, 2011. [Sign up to talk now!](Dec 13th 2011 Meetup)
+We agreed to have a meetup on Tuesday Dec 13th, 2011. [Sign up to talk now!](Dec 13th, 2011 Meetup)
