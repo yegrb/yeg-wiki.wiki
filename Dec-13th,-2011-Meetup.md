@@ -20,7 +20,7 @@ ANY REQUESTS FOR A REUBY RECAP?
 
 ## Lightning talks
 
-* ADD YOUR TEN MINUTE TALK HERE
+Ryan Jones - Twilio Voice!
 
 ## Demo
 
