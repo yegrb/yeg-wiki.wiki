@@ -8,8 +8,8 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 ## Upcoming events
 
-* jRuby Conf
-* DemoCamp
+* May 21st, 2012 - jRuby Conf 2012 ([tickets on sale now](http://www.eventbrite.com/event/2571529514))
+* Jan 18th, 2012 - DemoCamp 17 ([FB event](http://www.facebook.com/events/151764721594919/?ref=ts))
 
 Ask if anyone else has events to share.
 
