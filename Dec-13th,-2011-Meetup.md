@@ -8,15 +8,18 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 ## Upcoming events
 
-* ADD YOUR CONFERENCE REGISTRATIONS OR EVENT ANNOUNCEMENT
+* jRuby Conf
+* DemoCamp
+
+Ask if anyone else has events to share.
 
 ## Job announcements
 
-* ADD YOUR JOB HERE
+Does anyone have any jobs they'd like to share?
 
 ## Ruby Recap
 
-ANY REQUESTS FOR A REUBY RECAP?
+Mark Bennett - Sharing your code as a Ruby gem in 5-minutes
 
 ## Lightning talks
 
@@ -28,11 +31,15 @@ Ben Zittlau - Mongoid and NoSQL DB's
 
 ## Demo
 
-* ADD YOUR TEN MINUTE DEMO HERE
+No demos this month. We're looking for people to Demo their Ruby app in January. If you're interested email mark@yegrb.com, or reply @yegrb on Twitter.
 
 ## Talk ideas
 
-* ANY TALKS IDEAS OR ITEMS YOU'D LIKE US TO DISCUSS?
+Any talk ideas people would like to see covered.
+
+## House keeping
+
+We'd like to start teaching Ruby to new programmers in 2012 and are looking for members interested in helping out. If you're interested in helping out please give Tom your name, or reply @yegrb on Twitter and we'll start planning.
 
 ## Drinks
 
