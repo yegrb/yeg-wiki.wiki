@@ -21,7 +21,7 @@ Does anyone have any jobs they'd like to share?
 
 ## Ruby Recap
 
-Mark Bennett - Sharing your code as a Ruby gem in 5-minutes
+<del>Mark Bennett - Sharing your code as a Ruby gem in 5-minutes</del>
 
 ## Lightning talks
 
