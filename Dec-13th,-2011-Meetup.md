@@ -27,7 +27,7 @@ Does anyone have any jobs they'd like to share?
 
 Ryan Jones - Twilio Voice!
 
-Ben Zittlau - Mongoid and NoSQL DB's
+Ben Zittlau - [Mongoid and NoSQL DB's](https://docs.google.com/present/view?id=dgdtkx89_9cfv87chn)
 
 * This talk may be at a more general level of what NoSQL DB's are and when to use them, or at the more specific level of what Mongoid is and using it in a large Rails application.  If you have a preference let me know on @benzittlau on twitter, otherwise it will be decided by how I feel when I sit down to write the talk!
 
