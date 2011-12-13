@@ -4,7 +4,9 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 ## 5-minute Ruby News
 
-* ADD NEWS HERE
+* [Rails 3.13 released](http://weblog.rubyonrails.org/2011/11/20/rails-3-1-3-has-been-released) - fixes regression in 3.12
+
+Seems like a quiet month, and other big news?
 
 ## Upcoming events
 
