@@ -39,7 +39,7 @@ _What talks would you like to see at our next meetup?_
 
 ## Drinks
 
-The best part of the night for many of our members is after the talks are done, when we head to Original Joe's Varsity for food and drinks. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
+The best part of the night for many of our members is after the talks are done, when we head to RATT ([[map|http://maps.google.ca/maps/place?q=room+at+the+top&cid=9814268264566469572]]) for food and drinks. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
 
 This is your chance to catch up with other members, ask the questions you couldn't during the talks, or maybe just relax after a tough demo.
 
