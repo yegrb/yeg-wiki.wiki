@@ -10,7 +10,7 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 ## Upcoming events
 
-* 
+* Jan 27 - [[Startup Hackathon and Global Gamejam|http://startuphackathonglobalgamejam-estwhdr.eventbrite.ca/]]
 
 ## Job announcements
 
