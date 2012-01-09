@@ -28,11 +28,13 @@ The main part of each meetup is the lighting talks. We aim to have 2-3 of these.
 
 Each month we challenge a local developer or company working with Ruby to demonstrate their project. The goal of this segment to to share the real applications being developed with Ruby in Edmonton. The project can be open or closed source, and companies are encouraged to demonstrate their products.
 
-## Talk ideas
-
 ## Wrap-up
 
 Each meetup wraps up with a five minute planning session during which we plan the talks for the next month. We encourage members to propose talk topics for other members, but don't be surprised if you end up giving a talk or two yourself.
+
+### Talk ideas
+
+_What talks would you like to see at our next meetup?_
 
 ## Drinks
 
