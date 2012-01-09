@@ -10,7 +10,8 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 ## Upcoming events
 
-* Jan 27 - [[Startup Hackathon and Global Gamejam|http://startuphackathonglobalgamejam-estwhdr.eventbrite.ca/]]
+* _Jan 27_ - [[Startup Hackathon and Global Gamejam|http://startuphackathonglobalgamejam-estwhdr.eventbrite.ca/]] (Early bird until end of Jan. 19th)
+* _Apr 23-25_ - [[RailsConf 2012|http://railsconf2012.com/]] (Registration now open)
 
 ## Job announcements
 
