@@ -28,4 +28,4 @@ _We run a meetup on the third Tuesday of every month. Select a meetup below to r
 About Us
 ---------------
 
-YEGRB is a meetup for rubyist living in and around Edmonton.  Like the cyclons [[we've got a plan|Mission]].
+YEGRB is a meetup for rubyists living in and around Edmonton.  Like the cylons [[we've got a plan|Mission]].
