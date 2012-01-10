@@ -19,6 +19,9 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 There's nothing better than landing a sweet Ruby job. Every month we share the latest Ruby and related job announcements with our members. If you're hiring Rubyists let us know!
 
+ * _Yardstick Software_ - seeking full-time Rails developer
+ * _Lift_ - seeking Rails developers for full-time, part-time, contract
+
 ## Ruby Recap
 
 This is a special 10-minute lighting talk covering a basic Ruby skill each months. Past recaps have covered topics like Rack, Bundler, and RVM. You'd be surprised at some of the tricks even expert Rubyists learn during these sessions.
