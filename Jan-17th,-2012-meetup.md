@@ -1,4 +1,4 @@
-*WHEN*: Tuesday January 19th @ 18:30
+*WHEN*: Tuesday January 19th @ 18:30  
 *WHERE*: CSC-249 Computing Science Centre, University of Alberta ([[map|http://maps.google.ca/maps/place?q=computing+science,+edmonton&hl=en&ftid=0x53a0218a9ccbcfa5:0xaae88fa1314cc64e]])
 
 All our meetups follow a common format. They're based around 10 minute lightning talks. This may seem short, but we offer time after each talk for questions. We also encourage you to approach the speakers and other members at drinks after the talks are done if you've got more questions you'd like answered.
