@@ -9,6 +9,8 @@ There are lots of sites on the web that already teach you Ruby. Instead of makin
 
 If you're interested in learning Ruby quickly and without installing anything then [[tryruby.org|http://tryruby.org]] is the place to start. In about 15 minutes it will guide you through using the interactive ruby console (irb), and some of the basic syntax.
 
+New programmers should consider [[Learning to Program|http://pragprog.com/book/ltp2/learn-to-program]] from the Pragmatic Bookshelf. It starts you off from the basics, and is written in Ruby.
+
 When you're ready for something more advanced you can either turn to a book like [[The Well Grounded Rubyist|http://www.manning.com/black2/]], or the slightly unusual favourite [[Why's Poignant Guide|http://mislav.uniqpath.com/poignant-guide/]]. If you enjoy learning by doing then [[RubyKoans.org|http://rubykoans.com/]] is a great resource that teaches you from the terminal.
 
 Once you've got the basics covered I suggest heading to our [[Ruby resources]] page for some more advanced material. Questions are also always welcome on [[our mailing list|https://groups.google.com/forum/#!forum/yegrb]] and in [[the #yegrb IRC channel on Freenode|http://webchat.freenode.net/?channels=yegrb&uio=d4]]. Remember to share an example of your code if you want a specific answer. You can use [[Github's Gists|https://gist.github.com/]] to share long code snippets.
