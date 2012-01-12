@@ -11,7 +11,8 @@ Every month we go over a basic Ruby skill at the meetup.
 
 Ruby Books
 -------------------
-* [[The Well Grounded Rubyists|http://www.manning.com/black2/]] - a great introduction to ruby 1.9 and a good refresher for experienced rubyists
+* [[Learning to Program|http://pragprog.com/book/ltp2/learn-to-program]] - if you're new to programming this is where to get started. You'll be programming Ruby in no time.
+* [[The Well Grounded Rubyists|http://www.manning.com/black2/]] - this is the book to read if you've programmed a little Ruby, but want to take your understanding to the next level.
 * [[Ruby Best Practices|http://rubybestpractices.com/]] - get detailed advice on many common activities you'll do everyday in ruby
 
 Ruby Websites
