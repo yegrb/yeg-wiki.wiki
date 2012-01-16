@@ -1,5 +1,7 @@
 Looking for Ruby work in Edmonton?
 
+- [[Senior Web Developer Position Available  |http://www.techvibes.com/job/senior-web-developer]] contact [[Roberto Moreno|careers@redmantech.com]] for details
+
 - [[xFire is seeking a developer for front-end and infrastructure work|https://docs.google.com/leaf?id=1ZJ7hzcV24sJR6smh2O7rn9WNhdriuhO8M-X1QdVOLIe-sZoDTbVNFqFUAIpN&hl=en&authkey=CPue2uQJ]] contact [[Scott Montgomerie|montgomerie.scott@gmail.com]] for details
 - [[Edmonton based company looking for a RoR developer|https://github.com/yegrb/yeg-wiki/wiki/RoR-Developer-Contract-Based-in-Edmonton]] contact [[Ben Zittlau|ben@zittlau.ca]] for details
 
