@@ -11,7 +11,7 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 Next up, we've got a five minute recap of the big Ruby news from the past month. We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
 
- * [[GIS and GeoRails|http://www.daniel-azuma.com/blog/archives/category/tech/georails]] - 
+ * [[GIS and GeoRails tutorial|http://www.daniel-azuma.com/blog/archives/category/tech/georails]] - Daniel Azuma has been presenting an 8-part tutorial on doing georails.
  * [[RubyHeroes|http://rubyheroes.com/]] - Who has made a difference to your Ruby experience?
 
 ## Upcoming events
@@ -26,9 +26,9 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 There's nothing better than landing a sweet Ruby job. Every month we share the latest Ruby and related job announcements with our members. If you're hiring Rubyists let us know!
 
- * _Yardstick Software_ - [[https://groups.google.com/d/msg/yegrb/Q2OgYtHUUMo/LSaU7l7Wi_AJ|seeking full-time Rails developer]]
- * _Lift_ - [[https://groups.google.com/d/topic/yegrb/HlRTpQS-0Uc/discussion|seeking Rails developers for full-time, part-time, contract]]
- * _Redman Technologies_ - [[https://groups.google.com/d/topic/yegrb/9S8A-Li2JBo/discussion|seeking senior web developer]]
+ * _Yardstick Software_ - [[seeking full-time Rails developer|https://groups.google.com/d/msg/yegrb/Q2OgYtHUUMo/LSaU7l7Wi_AJ]]
+ * _Lift_ - [[seeking Rails developers for full-time, part-time, contract|https://groups.google.com/d/topic/yegrb/HlRTpQS-0Uc/discussion]]
+ * _Redman Technologies_ - [[seeking senior web developer|https://groups.google.com/d/topic/yegrb/9S8A-Li2JBo/discussion]]
 
 ## Ruby Recap
 
