@@ -16,7 +16,7 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 ## Upcoming events
 
-* _Jan 18_ - DemoCamp Edmonton
+* _Jan 18_ - [[DemoCamp Edmonton|http://www.startupedmonton.com/programs/democamp/]]
 * _Jan 25_ - [[TedX Talk @Lunch on Re-thinking Open Source Culture|http://tedtalksatlunch17.eventbrite.com/]]
 * _Jan 27_ - [[Startup Hackathon and Global Gamejam|http://startuphackathonglobalgamejam-estwhdr.eventbrite.ca/]] (Early bird until end of Jan. 19th)
 * _Apr 2-3_ - [[JSConf US 2012|http://2012.jsconf.us/]] (Early bird tickets on sale January 18th, 2012 at 3:00PM Eastern Time, will sell out)
