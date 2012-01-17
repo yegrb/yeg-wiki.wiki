@@ -26,8 +26,9 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 There's nothing better than landing a sweet Ruby job. Every month we share the latest Ruby and related job announcements with our members. If you're hiring Rubyists let us know!
 
- * _Yardstick Software_ - seeking full-time Rails developer
- * _Lift_ - seeking Rails developers for full-time, part-time, contract
+ * _Yardstick Software_ - [[https://groups.google.com/d/msg/yegrb/Q2OgYtHUUMo/LSaU7l7Wi_AJ|seeking full-time Rails developer]]
+ * _Lift_ - [[https://groups.google.com/d/topic/yegrb/HlRTpQS-0Uc/discussion|seeking Rails developers for full-time, part-time, contract]]
+ * _Redman Technologies_ - [[https://groups.google.com/d/topic/yegrb/9S8A-Li2JBo/discussion|seeking senior web developer]]
 
 ## Ruby Recap
 
