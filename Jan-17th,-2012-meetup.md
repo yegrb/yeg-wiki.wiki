@@ -39,7 +39,7 @@ There's nothing better than landing a sweet Ruby job. Every month we share the l
 
 The main part of each meetup is the lighting talks. We aim to have 2-3 of these. Each talk lasts 10-minutes with 5-minutes for questions afterwards. We divide the talks into advanced and basic slots; aiming to keep more experienced Rubyists engaged with the advanced talks, without scarying away new comers.
 
- * _[[Mark Bennett|http://twitter.com/MarkBennett]]_ - JavaScript debugging in the trenches
+ * _[[Mark Bennett|http://twitter.com/MarkBennett]]_ - [[JavaScript debugging in the trenches|https://gist.github.com/1629116]]
  * _[[Nathan Bertram|http://about.me/nathanbertram]]_ - Rails 3.1 asset pipeline
  * _[[Sean Ouimet|https://twitter.com/SkepticSean]]_ - The Mechanical Turk
 
