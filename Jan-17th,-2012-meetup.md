@@ -16,6 +16,8 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
  * foreman updates
  * formtastic updates
  * ruby 1.8.7 patch
+ * @darkhelmetlive is doing a shirt order
+ * @christiannaths is looking for projects his design students can participate in for his project class. Let him know!
 
 ## Upcoming events
 
