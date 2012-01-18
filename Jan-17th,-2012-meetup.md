@@ -13,6 +13,9 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
  * [[GIS and GeoRails tutorial|http://www.daniel-azuma.com/blog/archives/category/tech/georails]] - Daniel Azuma has been presenting an 8-part tutorial on doing georails.
  * [[RubyHeroes|http://rubyheroes.com/]] - Who has made a difference to your Ruby experience?
+ * foreman updates
+ * formtastic updates
+ * ruby 1.8.7 patch
 
 ## Upcoming events
 
