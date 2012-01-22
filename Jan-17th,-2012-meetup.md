@@ -13,11 +13,11 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
  * [[GIS and GeoRails tutorial|http://www.daniel-azuma.com/blog/archives/category/tech/georails]] - Daniel Azuma has been presenting an 8-part tutorial on doing georails.
  * [[RubyHeroes|http://rubyheroes.com/]] - Who has made a difference to your Ruby experience?
- * foreman updates
- * formtastic updates
- * ruby 1.8.7 patch
- * @darkhelmetlive is doing a shirt order
- * @christiannaths is looking for projects his design students can participate in for his project class. Let him know!
+ * [[foreman gem updates|https://github.com/ddollar/foreman]]
+ * [[formtastic 2.1 beta released|http://justinfrench.com/notebook/formtastic-210beta1-released]]
+ * [[ruby 1.8.7 DoS vulnerability patch|http://www.ruby-forum.com/topic/3312298]] 
+ * [[@darkhelmetlive|https://twitter.com/darkhelmetlive]] is [[doing a t-shirt order|http://www.facebook.com/YEGRB/posts/301226929929095]]. Let him know if you're interested.
+ * [[@christiannaths|https://twitter.com/christiannaths]] is looking for projects his design students can participate in for his project class. [[Let him know!|https://sites.google.com/site/dmit254webcapstone]]
 
 ## Upcoming events
 
