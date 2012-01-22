@@ -6,9 +6,11 @@ This wiki is a place for YEGRB members to post all the information that doesn't 
  * __Work__ - find [[Ruby Jobs In Edmonton]] [[Ruby Jobs in Calgary]]
  * __Help Out__ - by [[volunteering]] or attending one of our [[planning meetings]]
 
-## Jobs
+There's nothing better than landing a sweet Ruby job. Every month we share the latest Ruby and related job announcements with our members. If you're hiring Rubyists let us know!
 
-* Yardstick is looking for a web designer
+ * _Yardstick Software_ - [[seeking full-time Rails developer|https://groups.google.com/d/msg/yegrb/Q2OgYtHUUMo/LSaU7l7Wi_AJ]]
+ * _Lift_ - [[seeking Rails developers for full-time, part-time, contract|https://groups.google.com/d/topic/yegrb/HlRTpQS-0Uc/discussion]]
+ * _Redman Technologies_ - [[seeking senior web developer|https://groups.google.com/d/topic/yegrb/9S8A-Li2JBo/discussion]]
 
 Meetups
 ---------
