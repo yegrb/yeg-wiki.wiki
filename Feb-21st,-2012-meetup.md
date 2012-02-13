@@ -20,6 +20,8 @@ There's nothing better than landing a sweet Ruby job. Every month we share the l
 
 This is a special 10-minute lighting talk covering a basic Ruby skill each months. Past recaps have covered topics like Rack, Bundler, and RVM. You'd be surprised at some of the tricks even expert Rubyists learn during these sessions.
 
+ * What is the difference between a Proc, block and a lambda?
+
 ## Lightning talks
 
 The main part of each meetup is the lighting talks. We aim to have 2-3 of these. Each talk lasts 10-minutes with 5-minutes for questions afterwards. We divide the talks into advanced and basic slots; aiming to keep more experienced Rubyists engaged with the advanced talks, without scarying away new comers.
