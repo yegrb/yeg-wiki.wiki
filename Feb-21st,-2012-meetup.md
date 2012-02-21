@@ -12,9 +12,16 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group.
 
+* _Apr 2-3_ - [[JSConf US 2012|http://2012.jsconf.us/]] (Early bird tickets on sale January 18th, 2012 at 3:00PM Eastern Time, will sell out)
+* _Apr 23-25_ - [[RailsConf 2012|http://railsconf2012.com/]] (Registration now open)
+* _May 21-23_ - [[jRubyConf 2012|http://www.jrubyconf.com/]] (Talk proposals and registration now open)
+
 ## Job announcements
 
 There's nothing better than landing a sweet Ruby job. Every month we share the latest Ruby and related job announcements with our members. If you're hiring Rubyists let us know!
+
+ * _Lift_ - [[seeking Rails developers for full-time, part-time, contract|https://groups.google.com/d/topic/yegrb/HlRTpQS-0Uc/discussion]]
+ * _Redman Technologies_ - [[seeking senior web developer|https://groups.google.com/d/topic/yegrb/9S8A-Li2JBo/discussion]]
 
 ## Ruby Recap
 
@@ -22,23 +29,27 @@ This is a special 10-minute lighting talk covering a basic Ruby skill each month
 
  * What is the difference between a Proc, block and a lambda?
 
-## Lightning talks
+## Discussion
 
-The main part of each meetup is the lighting talks. We aim to have 2-3 of these. Each talk lasts 10-minutes with 5-minutes for questions afterwards. We divide the talks into advanced and basic slots; aiming to keep more experienced Rubyists engaged with the advanced talks, without scarying away new comers.
+This month we're doing something different and opening the room to discussion. This months question,
+
+   "How do you build your Ruby apps to scale?"
 
 ## Demo
 
 Each month we challenge a local developer or company working with Ruby to demonstrate their project. The goal of this segment to to share the real applications being developed with Ruby in Edmonton. The project can be open or closed source, and companies are encouraged to demonstrate their products.
 
-## Talk ideas
-
 ## Wrap-up
 
 Each meetup wraps up with a five minute planning session during which we plan the talks for the next month. We encourage members to propose talk topics for other members, but don't be surprised if you end up giving a talk or two yourself.
 
+## Talk ideas
+
+_Which topics or talks would you like to see done next month?_
+
 ## Drinks
 
-The best part of the night for many of our members is after the talks are done, when we head to Original Joe's Varsity for food and drinks. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
+The best part of the night for many of our members is after the talks are done, when we head to Room at the Top (RATT) for food and drinks. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
 
 This is your chance to catch up with other members, ask the questions you couldn't during the talks, or maybe just relax after a tough demo.
 
