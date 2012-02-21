@@ -12,6 +12,9 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
  * [[Offline Rails 3.1 and 3.2 docs from railsapi.com|https://github.com/voloko/sdoc/issues/29#issuecomment-3991060]] - handy for the plane!
  * [[Official Apple gcc download|http://kennethreitz.com/xcode-gcc-and-homebrew.html]] - build Ruby without downloading Xcode :)
  * [[Spree 1.0 released|http://spreecommerce.com/blog/2012/02/09/spree-1-0-0-released/]] - another great e-commerce option for Rails
+ * [[ Ruby Trick Shots|http://rubyreloaded.com/trickshots/]] - 24 fun Ruby tricks in a screencast
+ * [[ sidekq message processing|http://mperham.github.com/sidekiq/]] - multi-thread instead of multi-process with Resque compatable queues
+ * [[ jQuery Mobile 1.0.1|http://jquerymobile.com/blog/2012/01/26/jquery-mobile-1-0-1-released/]] - first maintenance release for jQM.
 
 ## Upcoming events
 
