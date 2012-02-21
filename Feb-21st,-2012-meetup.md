@@ -32,6 +32,10 @@ There's nothing better than landing a sweet Ruby job. Every month we share the l
  * _Lift_ - [[seeking Rails developers for full-time, part-time, contract|https://groups.google.com/d/topic/yegrb/HlRTpQS-0Uc/discussion]]
  * _Redman Technologies_ - [[seeking senior web developer|https://groups.google.com/d/topic/yegrb/9S8A-Li2JBo/discussion]]
 
+## T-Shirts
+
+Thanks to everyone that completed the t-shirt survey last week. We've got a good idea what people are looking for now, and are excited to announce a new contest to design the shirt. We're looking for people to submit designs using the new logo. At next months meetup we'll announce the designs and launch a vote to select a winning design. The designer of the winning shirt will get their own shirt paid for my the meetup.
+
 ## Ruby Recap
 
 This is a special 10-minute lighting talk covering a basic Ruby skill each months. Past recaps have covered topics like Rack, Bundler, and RVM. You'd be surprised at some of the tricks even expert Rubyists learn during these sessions.
