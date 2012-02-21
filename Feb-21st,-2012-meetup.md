@@ -22,10 +22,14 @@ There are so many events happening every month in Edmonton and around the world.
 
 * _Feb 22_ - [[StartupEdmonton GrowLab|http://www.startupedmonton.com/2012/02/growlab-are-you-an-entrepreneur-or-wantrepreneur/]]
 * _Mar 19-Apr 17_ - [[StartupEdmonton Preflight|http://www.goflightpath.com/preflight.html]] (workshops for launching your first app)
+* _Mar 21_ - [[DemoCamp|http://www.startupedmonton.com/programs/democamp/]]
+* _Apr_ - [[StartupEdmonton courses|http://www.startupedmonton.com/programs/]] (including an intro to programming via Ruby)
 * _Apr 2-3_ - [[JSConf US 2012|http://2012.jsconf.us/]] (Early bird tickets on sale January 18th, 2012 at 3:00PM Eastern Time, will sell out)
 * _Apr 23-25_ - [[RailsConf 2012|http://railsconf2012.com/]] (Registration now open)
 * _May 21-23_ - [[jRubyConf 2012|http://www.jrubyconf.com/]] (Talk proposals and registration now open)
 * _June_ - RailsConf should be announced soon, follow [[@railsconf|https://twitter.com/railsconf]] on Twitter if you want to go
+
+Startup Edmonton has also announced a new co-working space. Space is limited and they're [[acception applications from local startups now|http://www.startupedmonton.com/space/]].
 
 ## Job announcements
 
