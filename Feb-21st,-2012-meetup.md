@@ -11,6 +11,7 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
  * [[Ruby 1.9.3-p125 released|http://preview.ruby-lang.org/en/news/2012/02/16/ruby-1-9-3-p125-is-released/]] - new recommended version, includes OpenSSL fix
  * [[Offline Rails 3.1 and 3.2 docs from railsapi.com|https://github.com/voloko/sdoc/issues/29#issuecomment-3991060]] - handy for the plane!
  * [[Official Apple gcc download|http://kennethreitz.com/xcode-gcc-and-homebrew.html]] - build Ruby without downloading Xcode :)
+ * [[Spree 1.0 released|http://spreecommerce.com/blog/2012/02/09/spree-1-0-0-released/]] - another great e-commerce option for Rails
 
 ## Upcoming events
 
