@@ -8,6 +8,10 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 Next up, we've got a five minute recap of the big Ruby news from the past month. We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
 
+ * [[Ruby 1.9.3-p125 released|http://preview.ruby-lang.org/en/news/2012/02/16/ruby-1-9-3-p125-is-released/]] - new recommended version, includes OpenSSL fix
+ * [[Offline Rails 3.1 and 3.2 docs from railsapi.com|https://github.com/voloko/sdoc/issues/29#issuecomment-3991060]] - handy for the plane!
+ * [[Official Apple gcc download|http://kennethreitz.com/xcode-gcc-and-homebrew.html]] - build Ruby without downloading Xcode :)
+
 ## Upcoming events
 
 There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group.
