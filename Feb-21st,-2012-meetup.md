@@ -44,15 +44,17 @@ This is a special 10-minute lighting talk covering a basic Ruby skill each month
 
  * What is the difference between a Proc, block and a lambda?
 
+## Demo
+
+Each month we challenge a local developer or company working with Ruby to demonstrate their project. The goal of this segment to to share the real applications being developed with Ruby in Edmonton. The project can be open or closed source, and companies are encouraged to demonstrate their products.
+
+ * [[Yardstick Measure|http://getyardstick.com/]] - a local Ruby success story
+
 ## Discussion
 
 This month we're doing something different and opening the room to discussion. This months question,
 
    "How do you build your Ruby apps to scale?"
-
-## Demo
-
-Each month we challenge a local developer or company working with Ruby to demonstrate their project. The goal of this segment to to share the real applications being developed with Ruby in Edmonton. The project can be open or closed source, and companies are encouraged to demonstrate their products.
 
 ## Wrap-up
 
