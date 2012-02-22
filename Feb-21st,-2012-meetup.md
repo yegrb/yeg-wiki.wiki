@@ -68,6 +68,10 @@ Each meetup wraps up with a five minute planning session during which we plan th
 
 _Which topics or talks would you like to see done next month?_
 
+ * e-commerce
+ * user experience (Twitter Bootstrap, Foundation, workflow)
+ * scaling
+
 ## Drinks
 
 The best part of the night for many of our members is after the talks are done, when we head to Room at the Top (RATT) for food and drinks. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
