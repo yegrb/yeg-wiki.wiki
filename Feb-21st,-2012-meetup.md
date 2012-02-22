@@ -73,6 +73,8 @@ _Which topics or talks would you like to see done next month?_
  * user experience (Twitter Bootstrap, Foundation, workflow)
  * scaling Ruby
  * JavaScript meetup
+ * security in your Rails app
+ * Padrino
 
 ## Drinks
 
