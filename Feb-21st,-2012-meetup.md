@@ -70,7 +70,8 @@ _Which topics or talks would you like to see done next month?_
 
  * e-commerce
  * user experience (Twitter Bootstrap, Foundation, workflow)
- * scaling
+ * scaling Ruby
+ * JavaScript meetup
 
 ## Drinks
 
