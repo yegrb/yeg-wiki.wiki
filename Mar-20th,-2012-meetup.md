@@ -18,6 +18,7 @@ If you want to get regular news between meetups you should follow [[@yegrb|http:
 
 * _Mar 21_ - [[DemocampEdmonton 16|http://www.startupedmonton.com/programs/democamp/]] - Lots of fun demos tomorrow night, including some from the Ruby community.
 * _Mar 21 - Apr 21_ - [[Analytics Hackathon|http://www.startupedmonton.com/programs/analytics-hackathon/]] - Hack on some unique datasets from The Oilers, The City of Edmonton, and others for fame, fortune and other awesome prizes!
+* _Apr 4_ - [[TDD/BDD with RSpec and Cucumber @ AgileYEG|http://www.agileedmonton.org/2012/03/19/april-meeting-tddbdd-with-rspec-cucumber/]] - The Agile Edmonton meetup is still going strong, and their next lunchtime speaker is a Rubyist.
 * _Apr 23-25_ - [[RubyConf 2012|http://railsconf2012.com/]] - Speakers have been announced. Still time to get tickets.
 * _Apr 23-25_ - [[Analytics, Big Data, and the Cloud Conference|http://www.bestofanalytics.com/registration/]] - Presented by Athabasca, The UofA School of Business, and Albert Council of Technologies.
 * _Jun 27–29_ - [[Google I/O|https://developers.google.com/events/io/]] - The big Google conference. Registration starts (and ends) Mar 27th as 7am PDT.
