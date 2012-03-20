@@ -6,7 +6,10 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 ## 5-minute Ruby News
 
-Next up, we've got a five minute recap of the big Ruby news from the past month. We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
+* [[Bundler 1.1|http://rubygems.org/gems/bundler]] - Faster, smarter, more maintainable. Finding outdated gems is a breeze.
+* 
+
+If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
 
 ## Upcoming events
 
