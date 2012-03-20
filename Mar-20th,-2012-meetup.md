@@ -24,9 +24,23 @@ If you want to get regular news between meetups you should follow [[@yegrb|http:
 
 StartupEdmonton is still taking applications for their new space to open this spring. [[Get your application in ASAP|http://www.startupedmonton.com/space/application/]] if you're interested.
 
+## HackReduce
+
+YEGrb is also excited to be organizing Edmonton's first HackReduce. The main objective of the event is to develop and communicate a practical understanding of MapReduce algorithms and problem solving strategies. To achieve this objective participants will work in pairs to solve a intiging problem using MapReduce algorithms on an EC2 Hadoop cluster preconfigured for the event. Each pair will work on this problem for 40 minutes before taking 10 minutes to recap, then a ten minute break to refresh. Then participants swap partners and start again on the problem from scratch.
+
+We're taking suggestions for the problem and dataset to use, so reply [[@yegrb on Twitter|http://twitter.com/yegrb]] if you've got any suggestions. The HackReduce is tentatively planned for Saturday June 2nd. Follow [[@yegrb on Twitter|http://twitter.com/yegrb]] and [[signup for our mailing list|https://groups.google.com/forum/?fromgroups#!forum/yegrb]] to receive the latest updates.
+
+## T-Shirts
+
+We're extending the t-shirt contest for another month. An email with the new logo and offical YEGrb colours and fonts will go out after this meetup.
+
 ## Job announcements
 
-There's nothing better than landing a sweet Ruby job. Every month we share the latest Ruby and related job announcements with our members. If you're hiring Rubyists let us know!
+Programming Ruby is great, getting paid to program in Ruby is even better!
+
+
+
+We'd also like to thank the crew at Jobber for sponsoring pizza and drinks at tonight's meetup.
 
 ## Ruby Recap
 
