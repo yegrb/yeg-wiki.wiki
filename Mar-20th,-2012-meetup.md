@@ -51,23 +51,25 @@ Programming Ruby is great, getting paid to program in Ruby is even better!
 
 We'd also like to thank the crew at Jobber for sponsoring pizza and drinks at tonight's meetup.
 
-## Ruby Recap
+## Featured Talk
 
-This is a special 10-minute lighting talk covering a basic Ruby skill each months. Past recaps have covered topics like Rack, Bundler, and RVM. You'd be surprised at some of the tricks even expert Rubyists learn during these sessions.
+@christiannaths is kicking our designs butts with his talk on the, "Fundamental Design Principles – For People Who Can't Design Good."
+
+Here's how he describes it:
+
+_Non-designers (or "people who can't design good") often view design as a mystery; some right-brained out-of-body experience that they will never know. I will be discussing 4 basic principles of design that everyone, from programmer to artist, can use to help an audience understand the message being delivered. These design principles, when applied as rules, can help provide a linear pathway to good design._
 
 ## Lightning talks
 
-The main part of each meetup is the lighting talks. We aim to have 2-3 of these. Each talk lasts 10-minutes with 5-minutes for questions afterwards. We divide the talks into advanced and basic slots; aiming to keep more experienced Rubyists engaged with the advanced talks, without scarying away new comers.
-
-## Demo
-
-Each month we challenge a local developer or company working with Ruby to demonstrate their project. The goal of this segment to to share the real applications being developed with Ruby in Edmonton. The project can be open or closed source, and companies are encouraged to demonstrate their products.
-
-## Talk ideas
+* [[@RyanOnRails|http://twitter.com/RyanOnRails]] is talking about RubyMine and why it's new release has convinced him it's the Ruby IDE for him
 
 ## Wrap-up
 
 Each meetup wraps up with a five minute planning session during which we plan the talks for the next month. We encourage members to propose talk topics for other members, but don't be surprised if you end up giving a talk or two yourself.
+
+## Talk ideas
+
+_Any suggestions for upcoming talks?_
 
 ## Drinks
 
