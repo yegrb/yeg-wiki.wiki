@@ -63,6 +63,12 @@ _Non-designers (or "people who can't design good") often view design as a myster
 
 * [[@RyanOnRails|http://twitter.com/RyanOnRails]] is talking about RubyMine and why it's new release has convinced him it's the Ruby IDE for him
 
+## Exchange.js
+
+_This is the first of a new permanent feature at the YEGrb meetups. Each month we'll share a part of the exciting JavaScript world with our members._
+
+Take it away Sean! :)
+
 ## Wrap-up
 
 Each meetup wraps up with a five minute planning session during which we plan the talks for the next month. We encourage members to propose talk topics for other members, but don't be surprised if you end up giving a talk or two yourself.
