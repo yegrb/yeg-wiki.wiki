@@ -26,9 +26,18 @@ StartupEdmonton is still taking applications for their new space to open this sp
 
 ## HackReduce
 
-YEGrb is also excited to be organizing Edmonton's first HackReduce. The main objective of the event is to develop and communicate a practical understanding of MapReduce algorithms and problem solving strategies. To achieve this objective participants will work in pairs to solve a intiging problem using MapReduce algorithms on an EC2 Hadoop cluster preconfigured for the event. Each pair will work on this problem for 40 minutes before taking 10 minutes to recap, then a ten minute break to refresh. Then participants swap partners and start again on the problem from scratch.
+YEGrb is organizing Edmonton's first HackReduce event this June. The main objective of the event is to develop and communicate a practical understanding of MapReduce algorithms and problem solving strategies. To achieve this objective participants will work in pairs to solve a intiging problem using MapReduce algorithms on an EC2 Hadoop cluster preconfigured for the event. Each pair will work on this problem for 40 minutes before taking 10 minutes to recap, then a ten minute break to refresh. Then participants swap partners and start again on the problem from scratch.
 
-We're taking suggestions for the problem and dataset to use, so reply [[@yegrb on Twitter|http://twitter.com/yegrb]] if you've got any suggestions. The HackReduce is tentatively planned for Saturday June 2nd. Follow [[@yegrb on Twitter|http://twitter.com/yegrb]] and [[signup for our mailing list|https://groups.google.com/forum/?fromgroups#!forum/yegrb]] to receive the latest updates.
+We're taking suggestions for the problem and dataset to use, so reply [[@yegrb on Twitter|http://twitter.com/yegrb]] if you've got any suggestions.
+
+The HackReduce is tentatively planned for Saturday June 2nd. Follow [[@yegrb on Twitter|http://twitter.com/yegrb]] and [[signup for our mailing list|https://groups.google.com/forum/?fromgroups#!forum/yegrb]] to receive the latest updates.
+
+The event is intended to bring out a mix of new and experienced MapReduce and Hadoop developers, however we're encouraging any interested participants to take the time to learn a bit about Hadoop and install it on your machine before the event starts. We'll release specific resources and requirements closer to the event. Some books we're reading to prepare include:
+
+* [[Hadoop in Action|http://shop.oreilly.com/product/9780596521981.do]]
+* [[Manning's Big Data|http://www.manning.com/marz/]]
+
+Any other good resources for getting started with Hadoop?
 
 ## T-Shirts
 
