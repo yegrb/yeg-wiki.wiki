@@ -16,10 +16,11 @@ If you want to get regular news between meetups you should follow [[@yegrb|http:
 
 ## Upcoming events
 
+* Mar 21 - [[DemocampEdmonton 16|http://www.startupedmonton.com/programs/democamp/]] - Lots of fun demos tomorrow night, including some from the Ruby community.
 * Mar 21 - Apr 21 - [[Analytics Hackathon|http://www.startupedmonton.com/programs/analytics-hackathon/]] - Hack on some unique datasets from The Oilers, The City of Edmonton, and others for fame, fortune and other awesome prizes!
 * Apr 23-25 - [[RubyConf 2012|http://railsconf2012.com/]] - Speakers have been announced. Still time to get tickets.
 
-
+StartupEdmonton is still taking applications for their new space to open this spring. [[Get your application in ASAP|http://www.startupedmonton.com/space/application/]] if you're interested.
 
 ## Job announcements
 
