@@ -6,14 +6,20 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 ## 5-minute Ruby News
 
+* [[Rails 3.2.2|http://weblog.rubyonrails.org/2012/3/1/ann-rails-3-2-2-has-been-released/]] - bug fixes and two important security fixes.
 * [[Bundler 1.1|http://rubygems.org/gems/bundler]] - Faster, smarter, more maintainable. Finding outdated gems is a breeze.
-* 
+* [[MethodProfiler|https://github.com/change/method_profiler]] - Another interesting tool for profiling and understanding your code.
+* [[Faye 0.8|http://blog.jcoglan.com/2012/02/27/faye-0-8-the-refactoring/]] - this great Pub/Sub library has had a major refactoring to enable different messaging channels in the future.
+* [[Forking and joining problems in jRuby|http://www.igvita.com/2012/02/29/work-stealing-and-recursive-partitioning-with-fork-join/]] - an interesting way to scale your Ruby workload in jRuby.
 
 If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
 
 ## Upcoming events
 
-There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group.
+* Mar 21 - Apr 21 - [[Analytics Hackathon|http://www.startupedmonton.com/programs/analytics-hackathon/]] - Hack on some unique datasets from The Oilers, The City of Edmonton, and others for fame, fortune and other awesome prizes!
+* Apr 23-25 - [[RubyConf 2012|http://railsconf2012.com/]] - Speakers have been announced. Still time to get tickets.
+
+
 
 ## Job announcements
 
