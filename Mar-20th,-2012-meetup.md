@@ -49,7 +49,8 @@ We're extending the t-shirt contest for another month. An email with the new log
 
 Programming Ruby is great, getting paid to program in Ruby is even better!
 
-
+* [[Jobber|http://getjobber.com]] is building out a dynamic crew and looking for an accomplished leader for their new development team.
+* [[Clio|http://www.goclio.com/about/career_opportunities/]] - is hiring designers and programmers see their site for details.
 
 We'd also like to thank the crew at Jobber for sponsoring pizza and drinks at tonight's meetup.
 
