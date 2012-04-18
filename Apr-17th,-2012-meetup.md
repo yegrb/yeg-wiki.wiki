@@ -1,16 +1,15 @@
-All our meetups follow a common format. They're based around 10 minute lightning talks. This may seem short, but we offer time after each talk for questions. We also encourage you to approach the speakers and other members at drinks after the talks are done if you've got more questions you'd like answered.
-
-## Introductions
-
-Based on feedback from our members, we've revived the tradition of short introductions at the start of each meetup. Everyone has 30-seconds to share their name and to answer a short question about themselves. It doesn't take more than 10 minutes to get through everybody, and is a great way to break the ice.
-
 ## 5-minute Ruby News
 
-Next up, we've got a five minute recap of the big Ruby news from the past month. We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
+We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
+
+* [[Objects on Rails|http://objectsonrails.com/]] - [[Avdi Grimm's|http://avdi.org/]] latest opus on applying classical object oriented thought to Ruby apps. I'll be asking [[@nathany|http://twitter.com/nathany]] for a review later.
+* 
 
 ## Upcoming events
 
 There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group.
+
+* _Apr 23-35th_ - [[RailsConf 2012|http://railsconf2012.com/]]
 
 ## Job announcements
 
