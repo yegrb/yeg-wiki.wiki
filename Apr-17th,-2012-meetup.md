@@ -42,6 +42,8 @@ The main part of each meetup is the lighting talks. We aim to have 2-3 of these.
 
 ## Talk ideas
 
+* Meteour.js
+
 ## Wrap-up
 
 Each meetup wraps up with a five minute planning session during which we plan the talks for the next month. We encourage members to propose talk topics for other members, but don't be surprised if you end up giving a talk or two yourself.
