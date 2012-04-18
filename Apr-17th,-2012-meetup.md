@@ -19,6 +19,8 @@ There are so many events happening every month in Edmonton and around the world.
 
 There's nothing better than landing a sweet Ruby job. Every month we share the latest Ruby and related job announcements with our members. If you're hiring Rubyists let us know!
 
+* Jobber is hiring front and backend developers. [[Apply now|http://getjobber.com/jobs]]
+
 ## Ruby Recap
 
 This is a special 10-minute lighting talk covering a basic Ruby skill each months. Past recaps have covered topics like Rack, Bundler, and RVM. You'd be surprised at some of the tricks even expert Rubyists learn during these sessions.
