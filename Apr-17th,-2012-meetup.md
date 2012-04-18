@@ -3,7 +3,10 @@
 We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
 
 * [[Objects on Rails|http://objectsonrails.com/]] - [[Avdi Grimm's|http://avdi.org/]] latest opus on applying classical object oriented thought to Ruby apps. I'll be asking [[@nathany|http://twitter.com/nathany]] for a review later.
-* 
+* [[TorqueBox v2.0.0|http://torquebox.org/news/2012/04/02/torquebox-2-0-0-released/]] - Version 2.0 of Ruby in J2EE land
+* [[Ruby becomes an ISO standard|http://dallarosa.tumblr.com/post/20338743300/ruby-is-accepted-as-an-international-standard]] - Say hello to ISO/IEC 30170
+* [[Rails 3.2.3|http://weblog.rubyonrails.org/2012/3/30/ann-rails-3-2-3-has-been-released/]] - new apps from now on don't use mass assignment by default (no GitHub style hacks for you!)
+* [[GitHub Ruby Style|https://github.com/styleguide/ruby]] - style your Ruby with the brains of GitHub
 
 ## Upcoming events
 
