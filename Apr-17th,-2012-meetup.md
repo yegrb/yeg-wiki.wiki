@@ -46,6 +46,8 @@ The main part of each meetup is the lighting talks. We aim to have 2-3 of these.
 
 Each meetup wraps up with a five minute planning session during which we plan the talks for the next month. We encourage members to propose talk topics for other members, but don't be surprised if you end up giving a talk or two yourself.
 
+Thanks to [[Redman Technologies|http://www.redmantech.com/]] for providing the camera and recording. Also, thanks to [[Burmis Studio|http://burmis.ca]] for the pizza.
+
 ## Drinks
 
 The best part of the night for many of our members is after the talks are done, when we head to Original Joe's Varsity for food and drinks. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
