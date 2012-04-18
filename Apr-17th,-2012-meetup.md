@@ -36,6 +36,10 @@ The main part of each meetup is the lighting talks. We aim to have 2-3 of these.
 
 * [[@fnichol|http://twitter.com]] - [[TravisCI|http://travis-ci.org/]]
 
+## Exchange.js
+
+Sean Ouimet presented JavaScript news and the did a demo on the automated realistate video platform they created using [[Kaltura|http://www.kaltura.org/]], [[Amazon SQS|http://aws.amazon.com/sqs/]] and [[MLT (Media Lovin' Toolkit)|http://www.mltframework.org/twiki/bin/view/MLT/]].
+
 ## Talk ideas
 
 ## Wrap-up
