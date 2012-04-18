@@ -13,6 +13,7 @@ We focus on the big picture and only cover the big news stories. If you want to 
 There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group.
 
 * _Apr 23-35th_ - [[RailsConf 2012|http://railsconf2012.com/]]
+* _Apr 26th_ - [[NAIT Digital Media & IT Expo|http://sweb1.dmit.nait.ca/~expo/]]
 
 ## Job announcements
 
