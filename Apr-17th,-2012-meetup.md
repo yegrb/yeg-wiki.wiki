@@ -16,6 +16,7 @@ There are so many events happening every month in Edmonton and around the world.
 
 * _Apr 23-35th_ - [[RailsConf 2012|http://railsconf2012.com/]]
 * _Apr 26th_ - [[NAIT Digital Media & IT Expo|http://sweb1.dmit.nait.ca/~expo/]]
+* _June_ - Hackathon
 
 ## Job announcements
 
