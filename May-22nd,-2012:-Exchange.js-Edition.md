@@ -16,7 +16,7 @@ There are so many events happening every month in Edmonton and around the world.
 
 ## Lightning talks
 
-The specific topics will be announced shortly, but all will all be related to JavaScript this month. We're aiming to have 3-4 this month (depending on if there is also a demo.) Each talk lasts 10-minutes with 5-minutes for questions afterwards.
+The specific topics will be announced shortly, but all will all be related to JavaScript this month. We're aiming to have 3 this month plus a demo (see below.) Each talk lasts 10-minutes with 5-minutes for questions afterwards.
 
 ###Interested Speakers:
 
@@ -25,6 +25,8 @@ The specific topics will be announced shortly, but all will all be related to Ja
 * Daniel Huckstep [@darkhelmetlive](http://twitter.com/darkhelmetlive)
 
 ## Demo
+
+* Eric Warnke [@EricWarnke](http://twitter.com/ericwarnke) will be demoing his JavaScript powered product [Backup Box](https://mybackupbox.com/)
 
 Each month we challenge a local developer or company working with -Ruby- JavaScript to demonstrate their project. The goal of this segment to to share the real applications being developed with Ruby in Edmonton. The project can be open or closed source, and companies are encouraged to demonstrate their products.
 
