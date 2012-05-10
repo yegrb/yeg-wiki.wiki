@@ -1,0 +1,39 @@
+All our meetups follow a common format, though this month will be focus on Ruby's front-end (twice removed) cousin, JavaScript! Each 10-minute lightning talk will cover a different topic relating to the JavaScript ecosystem. 10 minutes may seem short, but we offer time after each talk for questions. We also encourage you to approach the speakers and other members at drinks after the talks are done if you've got more questions you'd like answered.
+
+Our recently added JavaScript segment (or dedicated meetups) are being called Exchange.js.
+
+## Introductions
+
+Based on feedback from our members, we've revived the tradition of short introductions at the start of each meetup. Everyone has 30-seconds to share their name and to answer a short question about themselves. It doesn't take more than 10 minutes to get through everybody, and is a great way to break the ice.
+
+## 5-minute Ruby and JavaScript News
+
+Next up, we've got a five minute recap of the big Ruby news from the past month. We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
+
+## Announcements
+
+There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group. We will also announce any relavent new job opportunities for the Rubyists and other developers in the room. If you have a job or event you'd like us to pass on, just let us know ahead of time.
+
+## Lightning talks
+
+The specific topics will be announced shortly, but all will all be related to JavaScript this month. We're aiming to have 3-4 this month (depending on if there is also a demo.) Each talk lasts 10-minutes with 5-minutes for questions afterwards.
+
+###Speakers:
+Nathan Young [@nathany](http://twitter.com/nathany)
+Mark Bennett [@markbennett](http://twitter.com/markbennett)
+
+## Demo
+
+Each month we challenge a local developer or company working with -Ruby- JavaScript to demonstrate their project. The goal of this segment to to share the real applications being developed with Ruby in Edmonton. The project can be open or closed source, and companies are encouraged to demonstrate their products.
+
+## Wrap-up
+
+Each meetup wraps up with a five minute planning session during which we plan the talks for the next month. We encourage members to propose talk topics for other members, but don't be surprised if you end up giving a talk or two yourself.
+
+## Drinks
+
+The best part of the night for many of our members is after the talks are done, when we head to Original Joe's Varsity for food and drinks. We're usually there be 8:30PM and anyone is welcome to join us there once the talks are done.
+
+This is your chance to catch up with other members, ask the questions you couldn't during the talks, or maybe just relax after a tough demo.
+
+_If you'd like to know more about upcoming meetups you can see a list of them on our homepage. Hope to see you at YEGrb soon!_
