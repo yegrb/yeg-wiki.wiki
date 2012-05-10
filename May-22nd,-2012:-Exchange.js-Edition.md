@@ -18,10 +18,11 @@ There are so many events happening every month in Edmonton and around the world.
 
 The specific topics will be announced shortly, but all will all be related to JavaScript this month. We're aiming to have 3-4 this month (depending on if there is also a demo.) Each talk lasts 10-minutes with 5-minutes for questions afterwards.
 
-###Speakers:
+###Interested Speakers:
 
-* Nathan Young [@nathany](http://twitter.com/nathany)
 * Mark Bennett [@markbennett](http://twitter.com/markbennett)
+* Nathan Young [@nathany](http://twitter.com/nathany)
+* Daniel Huckstep [@darkhelmetlive](http://twitter.com/darkhelmetlive)
 
 ## Demo
 
