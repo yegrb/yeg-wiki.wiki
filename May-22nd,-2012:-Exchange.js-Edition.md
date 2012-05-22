@@ -16,7 +16,7 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 ## Announcements
 
-There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group. We will also announce any relavent new job opportunities for the Rubyists and other developers in the room. If you have a job or event you'd like us to pass on, just let us know ahead of time.
+* _July 7_ - [Code Retreat Edmonton](http://coderetreatyeg2012.eventbrite.ca/) - spend a day hacking on the Game of Life and learning new languages and tips. Contact [@cbadkidrun](http://twitter.com/cbadkidrun) for details. Limited spots remaining.
 
 ## Lightning talks
 
