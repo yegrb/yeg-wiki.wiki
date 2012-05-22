@@ -10,6 +10,10 @@ Based on feedback from our members, we've revived the tradition of short introdu
 
 Next up, we've got a five minute recap of the big Ruby news from the past month. We focus on the big picture and only cover the big news stories. If you want to get regular news between meetups you should follow [[@yegrb|http://twitter.com/yegrb]] on Twitter, and check our list of [[Ruby resources]].
 
+### Ruby
+
+[RedHat hires some jRuby core team members](http://www.rubyinside.com/jruby-redhat-5856.html)
+
 ## Announcements
 
 There are so many events happening every month in Edmonton and around the world. We find the events and conferences that are most interesting to our members and share them with the group. We will also announce any relavent new job opportunities for the Rubyists and other developers in the room. If you have a job or event you'd like us to pass on, just let us know ahead of time.
