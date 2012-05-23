@@ -12,7 +12,9 @@ Next up, we've got a five minute recap of the big Ruby news from the past month.
 
 ### Ruby
 
+* [ChefConf wraps up](http://chefconf.opscode.com/) - ask [@fnichol](http://twitter.com/fnichol) about it. He was there!
 * [RedHat hires some jRuby core team members](http://www.rubyinside.com/jruby-redhat-5856.html)
+
 
 ## Announcements
 
