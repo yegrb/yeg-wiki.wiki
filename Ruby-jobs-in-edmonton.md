@@ -1,5 +1,6 @@
 Looking for Ruby work in Edmonton?
 
+- [[Pinshape | https://pinshape.com]] is looking for a kick-ass software developer with knowledge in any of the following: Ruby, Golang & Nodejs. Contact <andre@pinshape.com> for more information.
 - [[AgileStyle|http://www.agilestyle.com]] is looking for a [[full-time Ruby on Rails developer|http://www.agilestyle.com/careers]]. All experience levels welcome. Email [[ashley@agilestyle.com|mailto:ashley@agilestyle.com]] to apply (Jan 4, 2012)
 - [[Senior Web Developer Position Available  |http://www.techvibes.com/job/senior-web-developer]] contact [[Roberto Moreno|careers@redmantech.com]] for details
 - Looking for a short term Ruby on Rails contractor. Please contact [[Scott Montgomerie|montgomerie.scott@gmail.com]] for details (Aug 18, 2012) 
