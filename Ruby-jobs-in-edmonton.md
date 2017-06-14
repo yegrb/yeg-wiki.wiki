@@ -1,5 +1,9 @@
 Looking for Ruby work in Edmonton?
 
+- [[FilmReel, _powered by FAVA_ | https://filmreel.ca]] is looking for Ruby developers of all skills and availability. Currently using remote developers and looking for to build a local team. FAVA is a non-profit media arts co-op that has developed management software that it's sharing with other co-ops in Canada. Contact <favatv@fava.ca>
+
+is looking for a kick-ass software developer with knowledge in any of the following: Ruby, Golang & Nodejs. Contact <andre@pinshape.com> for more information.
+
 - [[Pinshape | https://pinshape.com]] is looking for a kick-ass software developer with knowledge in any of the following: Ruby, Golang & Nodejs. Contact <andre@pinshape.com> for more information.
 - [[AgileStyle|http://www.agilestyle.com]] is looking for a [[full-time Ruby on Rails developer|http://www.agilestyle.com/careers]]. All experience levels welcome. Email [[ashley@agilestyle.com|mailto:ashley@agilestyle.com]] to apply (Jan 4, 2012)
 - [[Senior Web Developer Position Available  |http://www.techvibes.com/job/senior-web-developer]] contact [[Roberto Moreno|careers@redmantech.com]] for details
